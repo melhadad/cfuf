@@ -2,10 +2,10 @@
 
 CFUF is a fast interpreter for the Functional Unification Formalism (FUF), the language used to write the SURGE grammar of English and the HUGG grammar of Hebrew. Given a description of what a sentence should mean, it unifies that description with a grammar and produces the sentence.
 
-Mark Kharitonov wrote CFUF in C++ for an M.Sc. thesis at Ben-Gurion University (1999), advised by Michael Elhadad. It is embedded in SCM, Aubrey Jaffer's Scheme interpreter. The original Lisp implementation of FUF is at [melhadad/fuf](https://github.com/melhadad/fuf).
+Mark Kharitonov wrote CFUF in C++ for an M.Sc. thesis at Ben-Gurion University (1999), advised by Michael Elhadad. It is embedded in SCM, Aubrey Jaffer's Scheme interpreter. The original Lisp implementation of FUF is at [melhadad/fuf](https://github.com/melhadad/fuf), and is described on the [FUF and SURGE page](https://bgunlp.github.io/fuf/).
 
-- **[Demo and explanations](https://www.cs.bgu.ac.il/~elhadad/nlpproj/cfuf/demo.html)** (also in this repository as [docs/demo.html](docs/demo.html))
-- **[The thesis](https://www.cs.bgu.ac.il/~elhadad/mark.pdf)**: *CFUF: A Fast Interpreter for the Functional Unification Formalism*
+- **[Demo and explanations](https://bgunlp.github.io/cfuf/)**
+- **[The thesis](https://bgunlp.github.io/theses/mark-kharitonov-msc-1999.pdf)**: *CFUF: A Fast Interpreter for the Functional Unification Formalism*
 
 ## Branches
 
