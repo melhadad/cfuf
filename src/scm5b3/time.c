@@ -43,6 +43,11 @@
    Author: Aubrey Jaffer */
 
 #include "scm.h"
+#if defined(__APPLE__) || defined(__linux__)
+# include <unistd.h>
+# undef CLK_TCK
+# define CLK_TCK sysconf(_SC_CLK_TCK)	/* times() ticks; not the historic 60 Hz */
+#endif
 
 #ifdef HAVE_CONFIG_H
 

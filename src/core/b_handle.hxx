@@ -117,7 +117,7 @@ public:
 	void dump() const 
 	{
 		cout << "HANDLE DUMP: " << typeid(*this).name() << " = [";
-		cout << hex << int(m_pointee) << " (" << typeid(*m_pointee).name() << ") "
+		cout << hex << long(m_pointee) << " (" << typeid(*m_pointee).name() << ") "
 			<< (m_pointee ? m_pointee->refCount() : 0) << " ]\n" << dec;
 	}
 #endif

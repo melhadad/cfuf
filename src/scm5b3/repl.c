@@ -43,6 +43,7 @@
    Author: Aubrey Jaffer */
 
 #include "scm.h"
+void do_warn();
 #include "setjump.h"
 void	igc P((char *what, STACKITEM *stackbase));
 void	unexec P((char *new_name, char *a_name, unsigned data_start,

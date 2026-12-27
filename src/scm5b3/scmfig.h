@@ -120,7 +120,7 @@ rgx.c	init_rgx();	regcomp and regexec. */
 /* Define CDR_DOUBLES if (sizeof(double)==sizeof(long)), i.e.
    a `single' is really a double. */
 # ifdef FLOATS
-#  ifdef __alpha
+#  if defined(__alpha) || defined(__LP64__)
 #   define CDR_DOUBLES
 #  endif
 
@@ -237,6 +237,9 @@ rgx.c	init_rgx();	regcomp and regexec. */
 #   endif
 #  endif
 # endif
+# ifdef __LP64__	/* longjmp() carries an int; SCM is a 64-bit long */
+#  define SHORT_INT
+# endif
 # ifdef MSDOS			/* Microsoft C 5.10 and 6.00A */
 #  ifndef GO32
 #   define SHORT_INT
@@ -271,7 +274,9 @@ rgx.c	init_rgx();	regcomp and regexec. */
 # ifdef linux
 #  define HAVE_SELECT
 #  define HAVE_SYS_TIME_H
-#  undef STDC_HEADERS
+#  ifndef __GLIBC__
+#   undef STDC_HEADERS
+#  endif
 # endif
 
 # ifdef _UNICOS

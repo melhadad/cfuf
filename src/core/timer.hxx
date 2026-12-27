@@ -22,7 +22,8 @@ struct FILETIME
 #include <unistd.h>
 
 #ifndef HZ
-#define FACTOR 60
+#include <unistd.h>
+#define FACTOR sysconf(_SC_CLK_TCK) // times() ticks per second; was a hard-coded 60
 #else
 #define FACTOR HZ
 #endif

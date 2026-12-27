@@ -272,7 +272,7 @@ SCM owidth(arg)
   if UNBNDP(arg) arg = cur_outp;
   ASSERT(NIMP(arg) && OPOUTPORTP(arg), arg, ARG1, s_owidth);
   if NIMP(*loc_stdscr)
-    if WINP(arg) return MAKINUM(WIN(arg)->_maxx+1);
+    if WINP(arg) return MAKINUM(getmaxx(WIN(arg)));
     else return MAKINUM(COLS);
   return MAKINUM(80);
 }
@@ -282,7 +282,7 @@ SCM oheight(arg)
   if UNBNDP(arg) arg = cur_outp;
   ASSERT(NIMP(arg) && OPOUTPORTP(arg), arg, ARG1, s_owidth);
   if NIMP(*loc_stdscr)
-    if WINP(arg) return MAKINUM(WIN(arg)->_maxy+1);
+    if WINP(arg) return MAKINUM(getmaxy(WIN(arg)));
     else return MAKINUM(LINES);
   return MAKINUM(24);
 }

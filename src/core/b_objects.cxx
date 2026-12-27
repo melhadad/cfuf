@@ -22,7 +22,7 @@ COutputStream g_nullOutput;
 #ifdef WIN32
 static const uint nFailObjMaxSize = 20;
 #else
-static const uint nFailObjMaxSize = 16;
+static const uint nFailObjMaxSize = sizeof(void*) == 8 ? 48 : 16; // a vtable pointer plus a std::string is up to 40 bytes
 #endif
 
 // there can be no more than 10 simultaneous Fail objects (actual figure is 3)
@@ -73,9 +73,9 @@ void *Fail::operator new(size_t size)
 }
 void Fail::operator delete(void *p)
 {
-	static uint start = reinterpret_cast<int>(buf);
-	static uint end = reinterpret_cast<int>(buf+nFailObjMaxNum);
-	uint cur = reinterpret_cast<int>(p);
+	static unsigned long start = reinterpret_cast<unsigned long>(buf);
+	static unsigned long end = reinterpret_cast<unsigned long>(buf+nFailObjMaxNum);
+	unsigned long cur = reinterpret_cast<unsigned long>(p);
 	if (start <= cur && cur < end)
 	{
 		Cell *cell = static_cast<Cell *>(p);

@@ -155,7 +155,7 @@ static char scm_s_getgroups[] = "getgroups";
 SCM scm_getgroups()
 {
   SCM grps, ans;
-  int ngroups = getgroups(NULL, 0);
+  int ngroups = getgroups(0, 0);
   if (!ngroups) return BOOL_F;
   NEWCELL(grps);
   DEFER_INTS;

@@ -21,6 +21,7 @@ void final_cfuf()
 void init_cfuf()
 {
 	CFUF::Initialize(new CScmInterp,true);
+	if (const char *seed = getenv("CFUF_SEED")) srand(atoi(seed)); // reproducible ralt/:random choices
 	add_final(final_cfuf);
 
 	// load cfuf modules

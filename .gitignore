@@ -1,0 +1,5 @@
+/build/
+/scm/bin/cfuf
+/src/scm5b3/scmflags.h
+/scm/toplevel/slibcat
+/benchmark/out/

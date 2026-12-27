@@ -17,7 +17,7 @@ struct Symbols{
   static char *insert(const char *str);
   static void clean();
 private:
-  typedef hash<const char *> hashstr;
+  typedef __gnu_cxx::hash<const char *> hashstr;
   typedef hash_set<const char*, hashstr, eqstr> symhash_t;
   static symhash_t s_symbols;
 };
