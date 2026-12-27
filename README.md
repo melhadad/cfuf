@@ -99,4 +99,10 @@ Tested on Apple silicon (Apple clang 21) and arm64 Debian 12 and 13 (GCC 12 and 
 
 ## License
 
-GNU General Public License, version 2; see [LICENSE](LICENSE). SCM and the SLIB library in `scm/slib` carry their own notices in their source files.
+CFUF is released under the [MIT License](LICENSE), by agreement of Mark Kharitonov and Michael Elhadad. This applies to the CFUF code on both branches (`src/core`, `src/front-end`, `src/addons`, its Scheme support files, and the 2026 additions) and to the SURGE grammar.
+
+The repository also contains code by others, which keeps its own license:
+
+- **SCM**, the Scheme interpreter in `src/scm5b3`, together with its files in `scm/toplevel` and `src/front-end/scm/scm.h`: GNU GPL version 2 or later, with an exception that allows linking it into programs under other licenses. See [src/scm5b3/COPYING](src/scm5b3/COPYING) and the notice at the top of each file.
+- **SLIB**, the Scheme library in `scm/slib`: permissive terms, stated in each file.
+- **HUGG**, the Hebrew grammar in `scm/hugg` and `lisp/hugg`, is by Yael Netzer. The MIT License here does not cover it.
