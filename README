@@ -1,0 +1,34 @@
+Make sure you are on a solaris machine.
+
+1. uncompress cfuf.tgz or cfuf.tar.bz2
+2. let $CFUF be the cfuf base directory, then execute from the command
+   prompt:
+# cd $CFUF
+# source update_path.csh
+   This sets the necessary environment variables.
+
+The $CFUF/scm/bin directory contains the following files:
+cfuf - the cfuf executable (interactive, integrated with scm5b3)
+
+The $CFUF/scm/toplevel directory contains three kinds of files:
+1. The cfuf toplevel scheme files:
+   base.scm cfuf.scm refresh-fug.scm and test.scm.
+2. The scheme files coming with the Aubrey Jaffer's scm5b3 package:
+   Iedline.scm Init.scm Link.scm Macro.scm Transcen.scm.
+3. slibcat is created automatically by the scm interpreter.
+   To make sure the correct version is created, remove the old slibcat
+   if it is there.
+   This means that the first time runfuf must be run by the owner of
+   the directory.
+
+Notes:
+ - The scheme port of surge linearizer (by Yael Netzer) is still under
+   developement. It is slow, but operational.
+   Generic linearizer will be made somewhere in the future.
+ - :wait is supported in a limited fashion. Its use is discouraged and
+   by default the :wait keyword is ignored by the parser.
+ - this version has a few bugs fixed, like an fset bug which caused
+   gr10 and gr11 to fail with ir10 and ir11 inputs respectively.
+ - some inputs unifying in FUF may fail in CFUF because of a different
+   constituent order CFUF chooses. In such cases try to increase the
+   ulimit from the default 2500 branches. The maximum is 65530.

@@ -1,0 +1,7 @@
+CFG=debug
+INC=
+OBJ_ROOT=/tmp/$(USER)/obj/
+PRODUCT_ROOT=/tmp/$(USER)/cfuf/bin/
+DEFINES=
+CFLAGS=-g
+CXXFLAGS=-g -Wno-deprecated

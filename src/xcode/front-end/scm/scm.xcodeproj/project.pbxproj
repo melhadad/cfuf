@@ -1,0 +1,263 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4D3209B60C762D02005E6C4E /* auxiliary.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209A40C762D02005E6C4E /* auxiliary.cxx */; };
+		4D3209B70C762D02005E6C4E /* bkclass.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209A60C762D02005E6C4E /* bkclass.cxx */; };
+		4D3209B80C762D02005E6C4E /* cpp2c.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209A70C762D02005E6C4E /* cpp2c.c */; };
+		4D3209B90C762D02005E6C4E /* fd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209A90C762D02005E6C4E /* fd.cxx */; };
+		4D3209BA0C762D02005E6C4E /* grammar.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209AA0C762D02005E6C4E /* grammar.cxx */; };
+		4D3209BB0C762D02005E6C4E /* misc.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209AB0C762D02005E6C4E /* misc.cxx */; };
+		4D3209BC0C762D02005E6C4E /* names.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209AD0C762D02005E6C4E /* names.cxx */; };
+		4D3209BD0C762D02005E6C4E /* runfuf.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209AE0C762D02005E6C4E /* runfuf.cxx */; };
+		4D3209BE0C762D02005E6C4E /* timer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209B30C762D02005E6C4E /* timer.cxx */; };
+		4D3209BF0C762D02005E6C4E /* type.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209B40C762D02005E6C4E /* type.cxx */; };
+		4D3209C00C762D02005E6C4E /* typehier.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D3209B50C762D02005E6C4E /* typehier.cxx */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4D3209740C762353005E6C4E /* cfuf */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = cfuf; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D3209A40C762D02005E6C4E /* auxiliary.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = auxiliary.cxx; path = "../../../front-end/scm/auxiliary.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209A50C762D02005E6C4E /* auxiliary.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = auxiliary.hxx; path = "../../../front-end/scm/auxiliary.hxx"; sourceTree = SOURCE_ROOT; };
+		4D3209A60C762D02005E6C4E /* bkclass.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = bkclass.cxx; path = "../../../front-end/scm/bkclass.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209A70C762D02005E6C4E /* cpp2c.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = cpp2c.c; path = "../../../front-end/scm/cpp2c.c"; sourceTree = SOURCE_ROOT; };
+		4D3209A80C762D02005E6C4E /* cpp2c.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = cpp2c.h; path = "../../../front-end/scm/cpp2c.h"; sourceTree = SOURCE_ROOT; };
+		4D3209A90C762D02005E6C4E /* fd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = fd.cxx; path = "../../../front-end/scm/fd.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209AA0C762D02005E6C4E /* grammar.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = grammar.cxx; path = "../../../front-end/scm/grammar.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209AB0C762D02005E6C4E /* misc.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = misc.cxx; path = "../../../front-end/scm/misc.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209AC0C762D02005E6C4E /* modules.inl */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = text; name = modules.inl; path = "../../../front-end/scm/modules.inl"; sourceTree = SOURCE_ROOT; };
+		4D3209AD0C762D02005E6C4E /* names.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = names.cxx; path = "../../../front-end/scm/names.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209AE0C762D02005E6C4E /* runfuf.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runfuf.cxx; path = "../../../front-end/scm/runfuf.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209AF0C762D02005E6C4E /* runfuf.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = runfuf.hxx; path = "../../../front-end/scm/runfuf.hxx"; sourceTree = SOURCE_ROOT; };
+		4D3209B00C762D02005E6C4E /* scheme.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = scheme.h; path = "../../../front-end/scm/scheme.h"; sourceTree = SOURCE_ROOT; };
+		4D3209B10C762D02005E6C4E /* scm.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = scm.h; path = "../../../front-end/scm/scm.h"; sourceTree = SOURCE_ROOT; };
+		4D3209B20C762D02005E6C4E /* stdrun.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = stdrun.h; path = "../../../front-end/scm/stdrun.h"; sourceTree = SOURCE_ROOT; };
+		4D3209B30C762D02005E6C4E /* timer.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = timer.cxx; path = "../../../front-end/scm/timer.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209B40C762D02005E6C4E /* type.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = type.cxx; path = "../../../front-end/scm/type.cxx"; sourceTree = SOURCE_ROOT; };
+		4D3209B50C762D02005E6C4E /* typehier.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = typehier.cxx; path = "../../../front-end/scm/typehier.cxx"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D3209720C762353005E6C4E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4D3209640C762319005E6C4E = {
+			isa = PBXGroup;
+			children = (
+				4D3209750C762353005E6C4E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4D3209750C762353005E6C4E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4D3209A30C762CCA005E6C4E /* Sources */,
+				4D3209740C762353005E6C4E /* cfuf */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4D3209A30C762CCA005E6C4E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4D3209A40C762D02005E6C4E /* auxiliary.cxx */,
+				4D3209A50C762D02005E6C4E /* auxiliary.hxx */,
+				4D3209A60C762D02005E6C4E /* bkclass.cxx */,
+				4D3209A70C762D02005E6C4E /* cpp2c.c */,
+				4D3209A80C762D02005E6C4E /* cpp2c.h */,
+				4D3209A90C762D02005E6C4E /* fd.cxx */,
+				4D3209AA0C762D02005E6C4E /* grammar.cxx */,
+				4D3209AB0C762D02005E6C4E /* misc.cxx */,
+				4D3209AC0C762D02005E6C4E /* modules.inl */,
+				4D3209AD0C762D02005E6C4E /* names.cxx */,
+				4D3209AE0C762D02005E6C4E /* runfuf.cxx */,
+				4D3209AF0C762D02005E6C4E /* runfuf.hxx */,
+				4D3209B00C762D02005E6C4E /* scheme.h */,
+				4D3209B10C762D02005E6C4E /* scm.h */,
+				4D3209B20C762D02005E6C4E /* stdrun.h */,
+				4D3209B30C762D02005E6C4E /* timer.cxx */,
+				4D3209B40C762D02005E6C4E /* type.cxx */,
+				4D3209B50C762D02005E6C4E /* typehier.cxx */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4D3209730C762353005E6C4E /* cfuf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D3209770C762353005E6C4E /* Build configuration list for PBXNativeTarget "cfuf" */;
+			buildPhases = (
+				4D3209710C762353005E6C4E /* Sources */,
+				4D3209720C762353005E6C4E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = cfuf;
+			productName = cfuf;
+			productReference = 4D3209740C762353005E6C4E /* cfuf */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D3209660C762319005E6C4E /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 4D3209670C762319005E6C4E /* Build configuration list for PBXProject "scm" */;
+			hasScannedForEncodings = 0;
+			mainGroup = 4D3209640C762319005E6C4E;
+			productRefGroup = 4D3209750C762353005E6C4E /* Products */;
+			projectDirPath = "";
+			targets = (
+				4D3209730C762353005E6C4E /* cfuf */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4D3209710C762353005E6C4E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D3209B60C762D02005E6C4E /* auxiliary.cxx in Sources */,
+				4D3209B70C762D02005E6C4E /* bkclass.cxx in Sources */,
+				4D3209B80C762D02005E6C4E /* cpp2c.c in Sources */,
+				4D3209B90C762D02005E6C4E /* fd.cxx in Sources */,
+				4D3209BA0C762D02005E6C4E /* grammar.cxx in Sources */,
+				4D3209BB0C762D02005E6C4E /* misc.cxx in Sources */,
+				4D3209BC0C762D02005E6C4E /* names.cxx in Sources */,
+				4D3209BD0C762D02005E6C4E /* runfuf.cxx in Sources */,
+				4D3209BE0C762D02005E6C4E /* timer.cxx in Sources */,
+				4D3209BF0C762D02005E6C4E /* type.cxx in Sources */,
+				4D3209C00C762D02005E6C4E /* typehier.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4D3209680C762319005E6C4E /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = debug;
+		};
+		4D3209690C762319005E6C4E /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+			};
+			name = release;
+		};
+		4D3209780C762353005E6C4E /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DSTROOT = "/tmp/$(PROJECT_NAME).dst";
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+				);
+				HEADER_SEARCH_PATHS = "";
+				INSTALL_PATH = "";
+				LIBRARY_SEARCH_PATHS = "../../core/build/$(CONFIGURATION)";
+				MACH_O_TYPE = mh_execute;
+				OTHER_LDFLAGS = (
+					"-lcfuf",
+					"-lscm",
+					"-lcurses",
+					"-lreadline",
+				);
+				PREBINDING = NO;
+				PRODUCT_NAME = cfuf;
+				USER_HEADER_SEARCH_PATHS = "../../../core ../../../scm5b3";
+				WARNING_CFLAGS = "-Wno-deprecated";
+				WARNING_LDFLAGS = "-Wno-deprecated";
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4D3209790C762353005E6C4E /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DSTROOT = "/tmp/$(PROJECT_NAME).dst";
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+				);
+				HEADER_SEARCH_PATHS = "";
+				INSTALL_PATH = "";
+				LIBRARY_SEARCH_PATHS = "../../core/build/$(CONFIGURATION)";
+				MACH_O_TYPE = mh_execute;
+				OTHER_LDFLAGS = (
+					"-lcfuf",
+					"-lscm",
+					"-lcurses",
+					"-lreadline",
+				);
+				PREBINDING = NO;
+				PRODUCT_NAME = cfuf;
+				USER_HEADER_SEARCH_PATHS = "../../../core ../../../scm5b3";
+				WARNING_CFLAGS = "-Wno-deprecated";
+				WARNING_LDFLAGS = "-Wno-deprecated";
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D3209670C762319005E6C4E /* Build configuration list for PBXProject "scm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D3209680C762319005E6C4E /* debug */,
+				4D3209690C762319005E6C4E /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4D3209770C762353005E6C4E /* Build configuration list for PBXNativeTarget "cfuf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D3209780C762353005E6C4E /* debug */,
+				4D3209790C762353005E6C4E /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D3209660C762319005E6C4E /* Project object */;
+}

@@ -1,0 +1,7 @@
+top-level
+(:bk-class (a f b c))
+(:index aaa)
+(:demo "hello")
+(:wait ((aaa any)))
+(:ignore wait)
+(((a

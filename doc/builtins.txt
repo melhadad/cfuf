@@ -1,0 +1,73 @@
+////////////////////////////////////////////////////////////////////////////////
+// fd
+cfuf:compile-fd          - (define compiled-fd (cfuf:compile-fd fd))
+cfuf:empty-fd?           - (if (cfuf:empty-fd? fd) ...)
+cfuf:fd?                 - (if (cfuf:fd? obj) ...)
+cfuf:equal-fd?           - (if (cfuf:fd-equal? fd1 fd2) ...) - performs deep comparison
+cfuf:get-special-attr    - (if (eq? (cfuf:get-special-attr fd) 'pattern)
+cfuf:unify-fd!           - (if (cfuf:unify-fd! compiled-fd compiled-grammar edge-list) ...)
+cfuf:copy-fd             - (define compiled-fd (cfuf:copy-fd compiled-fd))
+cfuf:cut-fd!             - (define compiled-fd (cfuf:cut-fd! compiled-fd))
+cfuf:delete-fd!          - (cfuf:delete-fd! compiled-fd)
+cfuf:paste-fd!           - (if (cfuf:paste-fd! compiled-dst dst-list compiled-src) ...)
+cfuf:get-type            - (define type (cfuf:get-type fdfd))
+cfuf:find-child          - (define childfd (cfuf:find-child fdfd edge/edge-list))
+cfuf:first-child         - (define chedge+chfd (cfuf:first-child fdfd))
+cfuf:first-parent        - (define chedge+chfd (cfuf:first-parent fdfd))
+cfuf:next-child          - (define chedge+chfd (cfuf:next-child fdfd))
+cfuf:next-parent         - (define chedge+chfd (cfuf:next-parent fdfd))
+cfuf:ucount              - (cfuf:ucount) - the number of branches visited during the last unification
+cfuf:fd->list            - (pretty-print (cfuf:fd->list compiled-fd))
+cfuf:file-pprint-fd      - (cfuf:file-pprint-fd compiled-fd fd-name file-name) - temporary
+
+////////////////////////////////////////////////////////////////////////////////
+// grammar
+cfuf:compile-grammar     - (define compiled-grammar (cfuf:compile-grammar grammar))
+cfuf:grammar?            - (if (cfuf:grammar? obj) ...)
+cfuf:doing-demo          - (cfuf:doing-demo [#f|#t]) - get/set demo processing status
+cfuf:doing-wait          - (cfuf:doing-wait [#f|#t]) - get/set wait processing status
+cfuf:doing-index         - (cfuf:doing-index [#f|#t]) - get/set index processing status
+cfuf:doing-bk-class      - (cfuf:doing-bk-class [#f|#t]) - get/set bk-class processing status
+
+////////////////////////////////////////////////////////////////////////////////
+// type
+cfuf:unify-types         - (cfuf:unify-types t1 t2) - get the result of unification of t1 and t2
+
+////////////////////////////////////////////////////////////////////////////////
+// typehier
+cfuf:define-feature-type - (cfuf:define-feature-type parent children-list)
+cfuf:reset-types         - (cfuf:reset-types [capacity]) - start defining types
+cfuf:realize-types       - (cfuf:realize-types) - end defining types
+cfuf:clear-types         - (cfuf:clear-types) == (begin (cfuf:reset-types) (cfuf:realize-types))
+cfuf:count-types         - (cfuf:count-types) - get the number of types defined so far
+cfuf:capacity-types      - (cfuf:capacity-types) - get the capacity of the type hierarchy
+cfuf:get-glb             - (define glb (cfuf:get-glb type1 type2)) - this is not unify-types
+
+////////////////////////////////////////////////////////////////////////////////
+// bk-class
+cfuf:define-bk-class     - (cfuf:define-bk-class feature class-list)
+cfuf:clear-bk-class      - (cfuf:clear-bk-class)
+cfuf:count-bk-class      - (define i (cfuf:count-bk-class))
+cfuf:capacity-bk-class   - (define i (cfuf:capacity-bk-class))
+
+////////////////////////////////////////////////////////////////////////////////
+// misc
+cfuf:split-paths         - (cfuf:split-paths [#f|#t]) - get/set path splitting
+cfuf:correct-given       - (cfuf:correct-given [#f|#t]) - get/set GIVEN semantics
+cfuf:silent              - (cfuf:silent [#f|#t]) - get/set silence status
+cfuf:trace-level         - (cfuf:m_nTraceLevel [l]) - get/set the trace level
+cfuf:ulimit              - (cfuf:ulimit [i]) - get/set max branch count in unification
+
+cfuf:register-categories-not-unified    - (cfuf:register-categories-not-unified list)
+cfuf:unregister-categories-not-unified  - (cfuf:unregister-categories-not-unified [list])
+cfuf:categories-not-unified             - (cfuf:categories-not-unified)
+
+////////////////////////////////////////////////////////////////////////////////
+// timer
+cfuf:make-timer            - (define timer (cfuf:make-timer))
+cfuf:reset-timer           - (cfuf:reset-timer timer)
+cfuf:go-timer              - (cfuf:go-timer timer)
+cfuf:stop-timer            - (cfuf:stop-timer timer)
+cfuf:forget-last-elapsed   - (cfuf:forget-last-elapsed timer) - forget the last measured interval
+cfuf:last-elapsed          - (cfuf:last-elapsed timer) - return the last measured interval
+cfuf:total-elapsed         - (cfuf:total-elapsed timer) - return the sum of measured intervals

@@ -1,0 +1,5 @@
+(load (string-append *cfuf-common-path* "testsuit/ir3.scm"))
+(def-test-func 'ir3_1 "John eats a meal." _ir3_1)
+(def-test-func 'ir3_2 "John gives a blue book to Mary." _ir3_2)
+(def-test-func 'ir3_3 "A book is given by John to Mary." _ir3_3)
+(def-test-func 'ir3_4 "Mary is thrown a heavy ball by John." _ir3_4)

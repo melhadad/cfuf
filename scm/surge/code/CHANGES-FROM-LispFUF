@@ -1,0 +1,21 @@
+1) Control statement.
+   Since the underlying interpreter is currently scheme, the control expressions must be valid scheme expressions.
+   There is a special expression which denotes the value of the node at some address. For example @a is the value of
+   the node at the arc <a> (@{^ a} denotes the same) and @{^ ^ a b c} - the value of the node at the path {^ ^ a b c}
+   from the current node.
+   Examples of control statements:
+   ((control (> @a 1))
+    (a {^ ^ number})
+    ...)
+   ((control (equal? @{^ ^ main-clause} 'aaa))
+    ...)
+   ((control (equal? @{^ lex} (string-append "boy-" @{^ boys kind lex})))
+    ...)
+2) Alt statement.
+   The only alt parameters currently understood are :index, :demo and :bk-class.
+   The parameter :wait will be added in the future.
+   The parameter :order is not going to be supported (use ralt instead of :order :random).
+   The parameter :ignore and :ignore-when will not be added likewise.
+3) :index parameter.
+   It is now an error to specify a normal path in the :index specification.
+   Use (:index (a b c)) instead of (:index {^ a b c}).

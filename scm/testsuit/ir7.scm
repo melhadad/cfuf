@@ -1,0 +1,7 @@
+(load (string-append *cfuf-common-path* "testsuit/ir7.scm"))
+(def-test-func 'ir7_1 "The Denver Nuggets edged the Celtics." _ir7_1)
+(def-test-func 'ir7_2 "The Denver Nuggets narrowly beat the Celtics." _ir7_2)
+(def-test-func 'ir7_3 "The Denver Nuggets narrowly beat the Celtics." _ir7_3)
+(def-test-func 'ir7_4 "The Denver Nuggets surprisingly beat the Celtics." _ir7_4)
+(def-test-func 'ir7_5 "The Denver Nuggets stunned the Celtics." _ir7_5)
+(def-test-func 'ir7_6 "The Denver Nuggets surprisingly nipped the Celtics." _ir7_6)

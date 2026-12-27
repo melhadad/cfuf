@@ -1,0 +1,219 @@
+// !$*UTF8*$!
+{
+	4D3209660C762319005E6C4E /* Project object */ = {
+		activeBuildConfigurationName = release;
+		activeExecutable = 4D3209760C762353005E6C4E /* cfuf */;
+		activeTarget = 4D3209730C762353005E6C4E /* cfuf */;
+		addToTargets = (
+			4D3209730C762353005E6C4E /* cfuf */,
+		);
+		breakpointsGroup = 4D3209A00C762CAC005E6C4E /* XCBreakpointsBucket */;
+		codeSenseManager = 4D32096B0C762319005E6C4E /* Code sense */;
+		executables = (
+			4D3209760C762353005E6C4E /* cfuf */,
+		);
+		ignoreBreakpointsInProjectsDict = {
+		};
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXErrorsWarningsDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXErrorsWarningsDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					365,
+					68.2085,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXErrorsWarningsDataSource_TypeID,
+					PBXErrorsWarningsDataSource_MessageID,
+					PBXErrorsWarningsDataSource_LocationID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					383,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					243,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.XCSCMDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					20,
+					471,
+					20,
+					48.1626,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_SCM_ColumnID,
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					200,
+					74,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 209413631;
+			PBXWorkspaceStateSaveDate = 209413631;
+		};
+		sourceControlManager = 4D32096A0C762319005E6C4E /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	4D32096A0C762319005E6C4E /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 1;
+		scmConfiguration = {
+		};
+		scmType = scm.subversion;
+	};
+	4D32096B0C762319005E6C4E /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	4D3209730C762353005E6C4E /* cfuf */ = {
+		activeExec = 0;
+		executables = (
+			4D3209760C762353005E6C4E /* cfuf */,
+		);
+	};
+	4D3209760C762353005E6C4E /* cfuf */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+			{
+				active = YES;
+				name = SCHEME_LIBRARY_PATH;
+				value = ../../../../../../scm/slib/;
+			},
+			{
+				active = YES;
+				name = CFUF_COMMON_PATH;
+				value = ../../../../../../common/;
+			},
+			{
+				active = YES;
+				name = CFUF_TESTSUIT_PATH;
+				value = ../../../../../../scm/testsuit/;
+			},
+			{
+				active = YES;
+				name = CFUF_TOPLEVEL_PATH;
+				value = ../../../../../../scm/toplevel/;
+			},
+			{
+				active = YES;
+				name = HUGG_PATH;
+				value = ../../../../../../scm/hugg/;
+			},
+			{
+				active = YES;
+				name = SURGE_LINEARIZER_PATH;
+				value = ../../../../../../scm/surge/linearizer/;
+			},
+			{
+				active = YES;
+				name = SURGE_PATH;
+				value = ../../../../../../scm/surge/;
+			},
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = cfuf;
+		sourceDirectories = (
+		);
+	};
+	4D3209A00C762CAC005E6C4E /* XCBreakpointsBucket */ = {
+		isa = XCBreakpointsBucket;
+		name = "Project Breakpoints";
+		objects = (
+		);
+	};
+	4D3209A70C762D02005E6C4E /* cpp2c.c */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {797, 336}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {797, 129}}";
+		};
+	};
+	4D3209AC0C762D02005E6C4E /* modules.inl */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {868, 781}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {868, 781}}";
+			sepNavWindowFrame = "{{15, 113}, {913, 910}}";
+		};
+	};
+}

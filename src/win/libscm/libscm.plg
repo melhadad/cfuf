@@ -1,0 +1,99 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: libscm - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136A.tmp" with contents
+[
+/nologo /ML /W3 /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fp"Release/libscm.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\cfuf\src\scm5b3\continue.c"
+"C:\cfuf\src\scm5b3\ecrt0.c"
+"C:\cfuf\src\scm5b3\eval.c"
+"C:\cfuf\src\scm5b3\findexec.c"
+"C:\cfuf\src\scm5b3\ioext.c"
+"C:\cfuf\src\scm5b3\ramap.c"
+"C:\cfuf\src\scm5b3\repl.c"
+"C:\cfuf\src\scm5b3\rope.c"
+"C:\cfuf\src\scm5b3\sc2.c"
+"C:\cfuf\src\scm5b3\scl.c"
+"C:\cfuf\src\scm5b3\script.c"
+"C:\cfuf\src\scm5b3\subr.c"
+"C:\cfuf\src\scm5b3\sys.c"
+"C:\cfuf\src\scm5b3\time.c"
+"C:\cfuf\src\scm5b3\unif.c"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136A.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136B.tmp" with contents
+[
+/nologo /ML /W3 /GX /O2 /D "NDEBUG" /D "_MBCS" /D "_LIB" /D "_WIN32" /D DISABLED_INITS="init_gsubr();init_crs();init_socket();init_posix();init_unix();init_record()" /D INITS="init_ramap();init_sc2();init_ioext();init_cfuf()" /D DISABLED_COMPILED_INITS="init_edline()" /D COMPILED_INITS="" /Fp"Release/libscm.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"C:\cfuf\src\scm5b3\scm.c"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136B.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136C.tmp" with contents
+[
+/nologo /out:"Release\libscm.lib" 
+.\Release\continue.obj
+.\Release\ecrt0.obj
+.\Release\eval.obj
+.\Release\findexec.obj
+.\Release\ioext.obj
+.\Release\ramap.obj
+.\Release\repl.obj
+.\Release\rope.obj
+.\Release\sc2.obj
+.\Release\scl.obj
+.\Release\scm.obj
+.\Release\script.obj
+.\Release\subr.obj
+.\Release\sys.obj
+.\Release\time.obj
+.\Release\unif.obj
+]
+Creating command line "link.exe -lib @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136C.tmp"
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136D.bat" with contents
+[
+@echo off
+.\custombuild.cmd .\Release C:\cfuf\src\win\scm
+]
+Creating command line "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP136D.bat"
+Compiling...
+continue.c
+ecrt0.c
+eval.c
+findexec.c
+ioext.c
+ramap.c
+repl.c
+rope.c
+sc2.c
+scl.c
+script.c
+subr.c
+C:\cfuf\src\scm5b3\subr.c(1540) : warning C4146: unary minus operator applied to unsigned type, result still unsigned
+C:\cfuf\src\scm5b3\subr.c(1748) : warning C4146: unary minus operator applied to unsigned type, result still unsigned
+C:\cfuf\src\scm5b3\subr.c(1994) : warning C4090: 'function' : different 'const' qualifiers
+C:\cfuf\src\scm5b3\subr.c(1994) : warning C4024: 'make_subr' : different types for formal and actual parameter 1
+sys.c
+time.c
+unif.c
+Compiling...
+scm.c
+C:\cfuf\src\scm5b3\scm.c(495) : warning C4013: 'init_cfuf' undefined; assuming extern returning int
+Creating library...
+<h3>Output Window</h3>
+Performing Custom Build Step on .\Release\libscm.lib
+***** C:\CFUF\SRC\WIN\SCM\..\..\SCM5B3\scmflags.h
+***** .\RELEASE\NEWFLAGS
+*****
+        1 file(s) copied.
+
+
+
+<h3>Results</h3>
+libscm.lib - 0 error(s), 5 warning(s)
+</pre>
+</body>
+</html>

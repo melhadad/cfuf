@@ -1,0 +1,96 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: libcommon - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP137C.tmp" with contents
+[
+/nologo /ML /W3 /GR /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fp"Release/libcommon.pch" /Yu"stdcfuf.h" /Fo"Release/" /Fd"Release/" /FD @..\includes.txt /c 
+"C:\cfuf\src\addons\common\args.cxx"
+"C:\cfuf\src\addons\common\fddump.cxx"
+"C:\cfuf\src\addons\common\grdump.cxx"
+"C:\cfuf\src\addons\common\parse.cxx"
+"C:\cfuf\src\addons\common\types.cxx"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP137C.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP137D.tmp" with contents
+[
+/nologo /ML /W3 /GR /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fp"Release/libcommon.pch" /Yc /Fo"Release/" /Fd"Release/" /FD @..\includes.txt /c 
+"C:\cfuf\src\win\libcore\stdcfuf.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP137D.tmp" 
+Creating command line "link.exe -lib /nologo /out:"Release\libcommon.lib"  .\Release\args.obj .\Release\fddump.obj .\Release\grdump.obj .\Release\parse.obj .\Release\stdcfuf.obj .\Release\types.obj "
+<h3>Output Window</h3>
+Compiling...
+stdcfuf.cpp
+../../../core/base/b_main\b_symbols.hxx(9) : error C2065: 'strcmp' : undeclared identifier
+../../../core/base/b_main\b_symbols.hxx(20) : error C2143: syntax error : missing ';' before '<'
+../../../core/base/b_main\b_symbols.hxx(20) : error C2059: syntax error : '<'
+../../../core/base/b_main\b_symbols.hxx(20) : error C2238: unexpected token(s) preceding ';'
+../../../core/base/b_main\b_symbols.hxx(21) : error C2143: syntax error : missing ';' before '<'
+../../../core/base/b_main\b_symbols.hxx(21) : error C2059: syntax error : '<'
+../../../core/base/b_main\b_symbols.hxx(21) : error C2238: unexpected token(s) preceding ';'
+../../../core/base/b_main\b_symbols.hxx(22) : error C2146: syntax error : missing ';' before identifier 's_symbols'
+../../../core/base/b_main\b_symbols.hxx(22) : error C2501: 's_symbols' : missing storage-class or type specifiers
+C:\Program Files\Microsoft Visual Studio\VC98\INCLUDE\string.h(107) : error C2373: 'strcmp' : redefinition; different type modifiers
+../../../core/base/b_main\b_objects.hxx(59) : error C2504: 'vector' : base class undefined
+../../../core/base/b_main\b_objects.hxx(59) : error C2143: syntax error : missing ',' before '<'
+../../../core/base/b_main\b_objects.hxx(59) : error C2059: syntax error : '<'
+../../../core/base/b_main\b_objects.hxx(64) : error C2629: unexpected 'class EdgeList ('
+../../../core/base/b_main\b_objects.hxx(64) : error C2334: unexpected token(s) preceding ':'; skipping apparent function body
+../../../core/base/b_main\b_objects.hxx(69) : error C2143: syntax error : missing ';' before '<'
+../../../core/base/b_main\b_objects.hxx(69) : error C2143: syntax error : missing ';' before '<'
+../../../core/base/b_main\b_objects.hxx(79) : error C2629: unexpected 'class CPath ('
+../../../core/base/b_main\b_objects.hxx(79) : error C2238: unexpected token(s) preceding ';'
+../../../core/base/b_main\b_objects.hxx(102) : error C2143: syntax error : missing ';' before '&'
+../../../core/base/b_main\b_objects.hxx(102) : error C2433: 'ostream' : 'inline' not permitted on data declarations
+../../../core/base/b_main\b_objects.hxx(102) : error C2501: 'ostream' : missing storage-class or type specifiers
+../../../core/base/b_main\b_objects.hxx(102) : error C2061: syntax error : identifier 'ostream'
+../../../core/base/b_main\b_objects.hxx(102) : error C2501: '<<' : missing storage-class or type specifiers
+../../../core/base/b_main\b_objects.hxx(102) : error C2809: 'operator <<' has no formal parameters
+../../../core/base/b_main\b_objects.hxx(102) : error C2065: 'os' : undeclared identifier
+../../../core/base/b_main\b_objects.hxx(102) : error C2065: 'obj' : undeclared identifier
+../../../core/base/b_main\b_objects.hxx(102) : error C2227: left of '->toString' must point to class/struct/union
+../../../core/base/b_main\b_objects.hxx(103) : error C2143: syntax error : missing ';' before '&'
+../../../core/base/b_main\b_objects.hxx(103) : error C2433: 'ostream' : 'inline' not permitted on data declarations
+../../../core/base/b_main\b_objects.hxx(103) : error C2501: 'ostream' : missing storage-class or type specifiers
+../../../core/base/b_main\b_objects.hxx(103) : error C2086: 'ostream' : redefinition
+../../../core/base/b_main\b_objects.hxx(103) : error C2061: syntax error : identifier 'ostream'
+../../../core/base/b_main\b_objects.hxx(103) : error C2501: '<<' : missing storage-class or type specifiers
+../../../core/base/b_main\b_objects.hxx(103) : error C2809: 'operator <<' has no formal parameters
+../../../core/base/b_main\b_objects.hxx(103) : error C2228: left of '.toString' must have class/struct/union type
+../../../core/base/b_main\b_objects.hxx(108) : error C2143: syntax error : missing ';' before '&'
+../../../core/base/b_main\b_objects.hxx(108) : error C2433: 'ostream' : 'inline' not permitted on data declarations
+../../../core/base/b_main\b_objects.hxx(108) : error C2501: 'ostream' : missing storage-class or type specifiers
+../../../core/base/b_main\b_objects.hxx(108) : error C2086: 'ostream' : redefinition
+../../../core/base/b_main\b_objects.hxx(108) : error C2059: syntax error : ';'
+../../../core/base/b_main\b_objects.hxx(108) : error C2061: syntax error : identifier 'ostream'
+../../../core/base/b_main\b_objects.hxx(109) : error C2954: template definitions cannot nest
+../../../core/base/b_main\b_env.hxx(35) : error C2504: 'vector' : base class undefined
+../../../core/base/b_main\b_env.hxx(35) : error C2143: syntax error : missing ',' before '<'
+../../../core/base/b_main\b_env.hxx(35) : error C2059: syntax error : '<'
+../../../core/base/b_main\b_env.hxx(37) : error C2146: syntax error : missing ';' before identifier 'LocIter'
+../../../core/base/b_main\b_env.hxx(37) : error C2501: 'LocIter' : missing storage-class or type specifiers
+../../../core/base/b_main\b_env.hxx(40) : error C2146: syntax error : missing ';' before identifier 'Begin'
+../../../core/base/b_main\b_env.hxx(40) : error C2501: 'LocIter' : missing storage-class or type specifiers
+../../../core/base/b_main\b_env.hxx(40) : warning C4183: 'Begin': member function definition looks like a ctor, but name does not match enclosing class
+../../../core/base/b_main\b_fail.hxx(42) : error C2143: syntax error : missing ';' before '&'
+../../../core/base/b_main\b_fail.hxx(42) : error C2433: 'ostream' : 'inline' not permitted on data declarations
+../../../core/base/b_main\b_fail.hxx(42) : error C2501: 'ostream' : missing storage-class or type specifiers
+../../../core/base/b_main\b_fail.hxx(42) : error C2086: 'ostream' : redefinition
+../../../core/base/b_main\b_fail.hxx(42) : error C2061: syntax error : identifier 'ostream'
+../../../core/base/b_main\b_fail.hxx(42) : error C2501: '<<' : missing storage-class or type specifiers
+../../../core/base/b_main\b_fail.hxx(42) : error C2809: 'operator <<' has no formal parameters
+../../../core/base/b_main\b_fail.hxx(42) : error C2227: left of '->GetDesc' must point to class/struct/union
+Error executing cl.exe.
+
+
+
+<h3>Results</h3>
+Unify.exe - 58 error(s), 1 warning(s)
+</pre>
+</body>
+</html>

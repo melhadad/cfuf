@@ -1,0 +1,7 @@
+(define fd '((cat clause) 
+             (process ((lex "give"))) 
+             (partic ((agent ((cat proper) 
+                              (lex "John"))) 
+                      (affected ((cat proper) 
+                                 (lex "Mary"))) 
+                      (possessed ((cat pronoun)))))))

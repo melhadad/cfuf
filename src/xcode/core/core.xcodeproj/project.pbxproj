@@ -1,0 +1,1252 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		4D0F88160C74A755003F840B /* scmflags */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 4D0F88170C74A788003F840B /* Build configuration list for PBXAggregateTarget "scmflags" */;
+			buildPhases = (
+				4D0F88150C74A755003F840B /* ShellScript */,
+			);
+			dependencies = (
+			);
+			name = scmflags;
+			productName = scmflags;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		4D0F86C00C73998F003F840B /* b_altparams.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F860E0C73998F003F840B /* b_altparams.cxx */; };
+		4D0F86C10C73998F003F840B /* b_altparams.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F860F0C73998F003F840B /* b_altparams.hxx */; };
+		4D0F86C20C73998F003F840B /* b_bits.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86100C73998F003F840B /* b_bits.cxx */; };
+		4D0F86C30C73998F003F840B /* b_bits.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86110C73998F003F840B /* b_bits.hxx */; };
+		4D0F86C40C73998F003F840B /* b_bkclass.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86120C73998F003F840B /* b_bkclass.cxx */; };
+		4D0F86C50C73998F003F840B /* b_bkclass.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86130C73998F003F840B /* b_bkclass.hxx */; };
+		4D0F86C60C73998F003F840B /* b_control.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86140C73998F003F840B /* b_control.cxx */; };
+		4D0F86C70C73998F003F840B /* b_control.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86150C73998F003F840B /* b_control.hxx */; };
+		4D0F86C80C73998F003F840B /* b_cset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86160C73998F003F840B /* b_cset.cxx */; };
+		4D0F86C90C73998F003F840B /* b_cset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86170C73998F003F840B /* b_cset.hxx */; };
+		4D0F86CA0C73998F003F840B /* b_cyque.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86180C73998F003F840B /* b_cyque.hxx */; };
+		4D0F86CB0C73998F003F840B /* b_debug_tracer.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86190C73998F003F840B /* b_debug_tracer.hxx */; };
+		4D0F86CC0C73998F003F840B /* b_defs.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F861A0C73998F003F840B /* b_defs.hxx */; };
+		4D0F86CD0C73998F003F840B /* b_deftypes.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F861B0C73998F003F840B /* b_deftypes.cxx */; };
+		4D0F86CE0C73998F003F840B /* b_deftypes.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F861D0C73998F003F840B /* b_deftypes.hxx */; };
+		4D0F86CF0C73998F003F840B /* b_env.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F861F0C73998F003F840B /* b_env.cxx */; };
+		4D0F86D00C73998F003F840B /* b_env.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86200C73998F003F840B /* b_env.hxx */; };
+		4D0F86D10C73998F003F840B /* b_extfwd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86210C73998F003F840B /* b_extfwd.hxx */; };
+		4D0F86D20C73998F003F840B /* b_fail.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86220C73998F003F840B /* b_fail.hxx */; };
+		4D0F86D30C73998F003F840B /* b_fset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86230C73998F003F840B /* b_fset.cxx */; };
+		4D0F86D40C73998F003F840B /* b_fset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86240C73998F003F840B /* b_fset.hxx */; };
+		4D0F86D50C73998F003F840B /* b_graphbase.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86250C73998F003F840B /* b_graphbase.hxx */; };
+		4D0F86D60C73998F003F840B /* b_handle.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86260C73998F003F840B /* b_handle.hxx */; };
+		4D0F86D70C73998F003F840B /* b_lexer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86270C73998F003F840B /* b_lexer.cxx */; };
+		4D0F86D80C73998F003F840B /* b_lexer.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86280C73998F003F840B /* b_lexer.hxx */; };
+		4D0F86D90C73998F003F840B /* b_nodebase.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86290C73998F003F840B /* b_nodebase.hxx */; };
+		4D0F86DA0C73998F003F840B /* b_objects.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F862A0C73998F003F840B /* b_objects.cxx */; };
+		4D0F86DB0C73998F003F840B /* b_objects.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F862B0C73998F003F840B /* b_objects.hxx */; };
+		4D0F86DC0C73998F003F840B /* b_pattern.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F862C0C73998F003F840B /* b_pattern.cxx */; };
+		4D0F86DD0C73998F003F840B /* b_pattern.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F862D0C73998F003F840B /* b_pattern.hxx */; };
+		4D0F86DE0C73998F003F840B /* b_predefined.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F862E0C73998F003F840B /* b_predefined.cxx */; };
+		4D0F86DF0C73998F003F840B /* b_predefined.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F862F0C73998F003F840B /* b_predefined.hxx */; };
+		4D0F86E00C73998F003F840B /* b_symbols.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86300C73998F003F840B /* b_symbols.hxx */; };
+		4D0F86E10C73998F003F840B /* b_tokhier.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86310C73998F003F840B /* b_tokhier.cxx */; };
+		4D0F86E20C73998F003F840B /* b_tokhier.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86320C73998F003F840B /* b_tokhier.hxx */; };
+		4D0F86E30C73998F003F840B /* b_typefwd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86330C73998F003F840B /* b_typefwd.hxx */; };
+		4D0F86E40C73998F003F840B /* c_altnode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F863C0C73998F003F840B /* c_altnode.cxx */; };
+		4D0F86E50C73998F003F840B /* c_altnode.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F863D0C73998F003F840B /* c_altnode.hxx */; };
+		4D0F86E60C73998F003F840B /* c_barecmds.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F863E0C73998F003F840B /* c_barecmds.hxx */; };
+		4D0F86E70C73998F003F840B /* c_barefd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F863F0C73998F003F840B /* c_barefd.cxx */; };
+		4D0F86E80C73998F003F840B /* c_barefd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86400C73998F003F840B /* c_barefd.hxx */; };
+		4D0F86E90C73998F003F840B /* c_baregr.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86410C73998F003F840B /* c_baregr.cxx */; };
+		4D0F86EA0C73998F003F840B /* c_baregr.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86420C73998F003F840B /* c_baregr.hxx */; };
+		4D0F86EB0C73998F003F840B /* c_branchnode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86430C73998F003F840B /* c_branchnode.cxx */; };
+		4D0F86EC0C73998F003F840B /* c_branchnode.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86440C73998F003F840B /* c_branchnode.hxx */; };
+		4D0F86ED0C73998F003F840B /* c_cell.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86450C73998F003F840B /* c_cell.hxx */; };
+		4D0F86EE0C73998F003F840B /* c_cset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86460C73998F003F840B /* c_cset.cxx */; };
+		4D0F86EF0C73998F003F840B /* c_cset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86470C73998F003F840B /* c_cset.hxx */; };
+		4D0F86F00C73998F003F840B /* c_curloc.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86480C73998F003F840B /* c_curloc.cxx */; };
+		4D0F86F10C73998F003F840B /* c_curloc.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86490C73998F003F840B /* c_curloc.hxx */; };
+		4D0F86F20C73998F003F840B /* c_debug.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F864A0C73998F003F840B /* c_debug.cxx */; };
+		4D0F86F30C73998F003F840B /* c_debug.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F864B0C73998F003F840B /* c_debug.hxx */; };
+		4D0F86F40C73998F003F840B /* c_extcmds.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F864C0C73998F003F840B /* c_extcmds.hxx */; };
+		4D0F86F50C73998F003F840B /* c_extfd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F864D0C73998F003F840B /* c_extfd.cxx */; };
+		4D0F86F60C73998F003F840B /* c_extfd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F864E0C73998F003F840B /* c_extfd.hxx */; };
+		4D0F86F70C73998F003F840B /* c_extgr.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F864F0C73998F003F840B /* c_extgr.cxx */; };
+		4D0F86F80C73998F003F840B /* c_extgr.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86500C73998F003F840B /* c_extgr.hxx */; };
+		4D0F86F90C73998F003F840B /* c_fdbase.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86510C73998F003F840B /* c_fdbase.cxx */; };
+		4D0F86FA0C73998F003F840B /* c_fdbase.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86520C73998F003F840B /* c_fdbase.hxx */; };
+		4D0F86FB0C73998F003F840B /* c_fdcmp.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86530C73998F003F840B /* c_fdcmp.cxx */; };
+		4D0F86FC0C73998F003F840B /* c_fdcmp.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86540C73998F003F840B /* c_fdcmp.hxx */; };
+		4D0F86FD0C73998F003F840B /* c_fddump.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86550C73998F003F840B /* c_fddump.cxx */; };
+		4D0F86FE0C73998F003F840B /* c_fddump.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86560C73998F003F840B /* c_fddump.hxx */; };
+		4D0F86FF0C73998F003F840B /* c_fditerator.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86570C73998F003F840B /* c_fditerator.cxx */; };
+		4D0F87000C73998F003F840B /* c_fditerator.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86580C73998F003F840B /* c_fditerator.hxx */; };
+		4D0F87010C73998F003F840B /* c_fdnode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86590C73998F003F840B /* c_fdnode.cxx */; };
+		4D0F87020C73998F003F840B /* c_fdnode.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F865A0C73998F003F840B /* c_fdnode.hxx */; };
+		4D0F87030C73998F003F840B /* c_fdnode2path.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F865B0C73998F003F840B /* c_fdnode2path.cxx */; };
+		4D0F87040C73998F003F840B /* c_fdnode2path.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F865C0C73998F003F840B /* c_fdnode2path.hxx */; };
+		4D0F87050C73998F003F840B /* c_fdpprint.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F865D0C73998F003F840B /* c_fdpprint.cxx */; };
+		4D0F87060C73998F003F840B /* c_fdpprint.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F865E0C73998F003F840B /* c_fdpprint.hxx */; };
+		4D0F87070C73998F003F840B /* c_fdunify.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F865F0C73998F003F840B /* c_fdunify.cxx */; };
+		4D0F87080C73998F003F840B /* c_fdunify.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86600C73998F003F840B /* c_fdunify.hxx */; };
+		4D0F87090C73998F003F840B /* c_fdwalk.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86610C73998F003F840B /* c_fdwalk.cxx */; };
+		4D0F870A0C73998F003F840B /* c_fdwalk.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86620C73998F003F840B /* c_fdwalk.hxx */; };
+		4D0F870B0C73998F003F840B /* c_fset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86630C73998F003F840B /* c_fset.cxx */; };
+		4D0F870C0C73998F003F840B /* c_fset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86640C73998F003F840B /* c_fset.hxx */; };
+		4D0F870D0C73998F003F840B /* c_genericset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86650C73998F003F840B /* c_genericset.hxx */; };
+		4D0F870E0C73998F003F840B /* c_grdump.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86660C73998F003F840B /* c_grdump.cxx */; };
+		4D0F870F0C73998F003F840B /* c_grdump.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86670C73998F003F840B /* c_grdump.hxx */; };
+		4D0F87100C73998F003F840B /* c_griterator.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86680C73998F003F840B /* c_griterator.cxx */; };
+		4D0F87110C73998F003F840B /* c_griterator.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86690C73998F003F840B /* c_griterator.hxx */; };
+		4D0F87120C73998F003F840B /* c_grnode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F866A0C73998F003F840B /* c_grnode.cxx */; };
+		4D0F87130C73998F003F840B /* c_grnode.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F866B0C73998F003F840B /* c_grnode.hxx */; };
+		4D0F87140C73998F003F840B /* c_patnode.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F866C0C73998F003F840B /* c_patnode.cxx */; };
+		4D0F87150C73998F003F840B /* c_patnode.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F866D0C73998F003F840B /* c_patnode.hxx */; };
+		4D0F87160C73998F003F840B /* c_pattern.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F866E0C73998F003F840B /* c_pattern.cxx */; };
+		4D0F87170C73998F003F840B /* c_pattern.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F866F0C73998F003F840B /* c_pattern.hxx */; };
+		4D0F87180C73998F003F840B /* c_special.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86700C73998F003F840B /* c_special.hxx */; };
+		4D0F87190C73998F003F840B /* c_tkdot.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86710C73998F003F840B /* c_tkdot.cxx */; };
+		4D0F871A0C73998F003F840B /* c_tkdot.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86720C73998F003F840B /* c_tkdot.hxx */; };
+		4D0F871B0C73998F003F840B /* cfuf_bkclass.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86730C73998F003F840B /* cfuf_bkclass.cxx */; };
+		4D0F871C0C73998F003F840B /* cfuf_bkclass.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86740C73998F003F840B /* cfuf_bkclass.hxx */; };
+		4D0F871D0C73998F003F840B /* cfuf_fd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86750C73998F003F840B /* cfuf_fd.cxx */; };
+		4D0F871E0C73998F003F840B /* cfuf_fd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86760C73998F003F840B /* cfuf_fd.hxx */; };
+		4D0F871F0C73998F003F840B /* cfuf_grammar.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86770C73998F003F840B /* cfuf_grammar.cxx */; };
+		4D0F87200C73998F003F840B /* cfuf_grammar.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86780C73998F003F840B /* cfuf_grammar.hxx */; };
+		4D0F87210C73998F003F840B /* cfuf_misc.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86790C73998F003F840B /* cfuf_misc.cxx */; };
+		4D0F87220C73998F003F840B /* cfuf_misc.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F867A0C73998F003F840B /* cfuf_misc.hxx */; };
+		4D0F87230C73998F003F840B /* cfuf_special.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F867B0C73998F003F840B /* cfuf_special.cxx */; };
+		4D0F87240C73998F003F840B /* cfuf_special.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F867C0C73998F003F840B /* cfuf_special.hxx */; };
+		4D0F87250C73998F003F840B /* cfuf_type.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F867D0C73998F003F840B /* cfuf_type.cxx */; };
+		4D0F87260C73998F003F840B /* cfuf_type.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F867E0C73998F003F840B /* cfuf_type.hxx */; };
+		4D0F87270C73998F003F840B /* cfuf_typehier.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F867F0C73998F003F840B /* cfuf_typehier.cxx */; };
+		4D0F87280C73998F003F840B /* cfuf_typehier.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86800C73998F003F840B /* cfuf_typehier.hxx */; };
+		4D0F87290C73998F003F840B /* cfuf.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86810C73998F003F840B /* cfuf.cxx */; };
+		4D0F872A0C73998F003F840B /* cfuf.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86820C73998F003F840B /* cfuf.hxx */; };
+		4D0F872B0C73998F003F840B /* ctrlc.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86830C73998F003F840B /* ctrlc.cxx */; };
+		4D0F872C0C73998F003F840B /* ctrlc.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86840C73998F003F840B /* ctrlc.hxx */; };
+		4D0F872E0C73998F003F840B /* p_alt.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86870C73998F003F840B /* p_alt.cxx */; };
+		4D0F872F0C73998F003F840B /* p_alt.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86880C73998F003F840B /* p_alt.hxx */; };
+		4D0F87300C73998F003F840B /* p_altparams.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86890C73998F003F840B /* p_altparams.cxx */; };
+		4D0F87310C73998F003F840B /* p_altparams.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F868A0C73998F003F840B /* p_altparams.hxx */; };
+		4D0F87320C73998F003F840B /* p_control.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F868B0C73998F003F840B /* p_control.cxx */; };
+		4D0F87330C73998F003F840B /* p_control.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F868C0C73998F003F840B /* p_control.hxx */; };
+		4D0F87340C73998F003F840B /* p_cset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F868D0C73998F003F840B /* p_cset.cxx */; };
+		4D0F87350C73998F003F840B /* p_cset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F868E0C73998F003F840B /* p_cset.hxx */; };
+		4D0F87360C73998F003F840B /* p_external.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F868F0C73998F003F840B /* p_external.cxx */; };
+		4D0F87370C73998F003F840B /* p_external.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86900C73998F003F840B /* p_external.hxx */; };
+		4D0F87380C73998F003F840B /* p_fset.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86910C73998F003F840B /* p_fset.cxx */; };
+		4D0F87390C73998F003F840B /* p_fset.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86920C73998F003F840B /* p_fset.hxx */; };
+		4D0F873A0C73998F003F840B /* p_misc.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86930C73998F003F840B /* p_misc.cxx */; };
+		4D0F873B0C73998F003F840B /* p_objects.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86950C73998F003F840B /* p_objects.cxx */; };
+		4D0F873C0C73998F003F840B /* p_objects.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86970C73998F003F840B /* p_objects.hxx */; };
+		4D0F873D0C73998F003F840B /* p_parser.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86990C73998F003F840B /* p_parser.cxx */; };
+		4D0F873E0C73998F003F840B /* p_parser.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F869B0C73998F003F840B /* p_parser.hxx */; };
+		4D0F873F0C73998F003F840B /* p_pattern.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F869D0C73998F003F840B /* p_pattern.cxx */; };
+		4D0F87400C73998F003F840B /* p_pattern.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F869E0C73998F003F840B /* p_pattern.hxx */; };
+		4D0F87410C73998F003F840B /* p_special.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F869F0C73998F003F840B /* p_special.hxx */; };
+		4D0F87420C73998F003F840B /* p_typeparsers.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86A00C73998F003F840B /* p_typeparsers.hxx */; };
+		4D0F87430C73998F003F840B /* p_wait.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86A10C73998F003F840B /* p_wait.cxx */; };
+		4D0F87440C73998F003F840B /* stdcfuf.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86A20C73998F003F840B /* stdcfuf.h */; };
+		4D0F87450C73998F003F840B /* t_base.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86A30C73998F003F840B /* t_base.cxx */; };
+		4D0F87460C73998F003F840B /* t_base.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86A40C73998F003F840B /* t_base.hxx */; };
+		4D0F87470C73998F003F840B /* t_branch.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86A50C73998F003F840B /* t_branch.cxx */; };
+		4D0F87480C73998F003F840B /* t_branch.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86A60C73998F003F840B /* t_branch.hxx */; };
+		4D0F87490C73998F003F840B /* t_cmd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86A70C73998F003F840B /* t_cmd.cxx */; };
+		4D0F874A0C73998F003F840B /* t_cmd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86A80C73998F003F840B /* t_cmd.hxx */; };
+		4D0F874B0C73998F003F840B /* t_constituent.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86A90C73998F003F840B /* t_constituent.cxx */; };
+		4D0F874C0C73998F003F840B /* t_constituent.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86AA0C73998F003F840B /* t_constituent.hxx */; };
+		4D0F874D0C73998F003F840B /* t_tracer_l1.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86AB0C73998F003F840B /* t_tracer_l1.hxx */; };
+		4D0F874E0C73998F003F840B /* t_tracer_l2.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86AC0C73998F003F840B /* t_tracer_l2.hxx */; };
+		4D0F874F0C73998F003F840B /* t_tracer_l3.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86AD0C73998F003F840B /* t_tracer_l3.hxx */; };
+		4D0F87500C73998F003F840B /* t_tracerdefs.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86AE0C73998F003F840B /* t_tracerdefs.hxx */; };
+		4D0F87510C73998F003F840B /* timer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86AF0C73998F003F840B /* timer.cxx */; };
+		4D0F87520C73998F003F840B /* timer.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B00C73998F003F840B /* timer.hxx */; };
+		4D0F87530C73998F003F840B /* u_base.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B10C73998F003F840B /* u_base.hxx */; };
+		4D0F87540C73998F003F840B /* u_btrv.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86B20C73998F003F840B /* u_btrv.cxx */; };
+		4D0F87550C73998F003F840B /* u_btrv.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B30C73998F003F840B /* u_btrv.hxx */; };
+		4D0F87560C73998F003F840B /* u_ctrv.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86B40C73998F003F840B /* u_ctrv.cxx */; };
+		4D0F87570C73998F003F840B /* u_ctrv.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B50C73998F003F840B /* u_ctrv.hxx */; };
+		4D0F87580C73998F003F840B /* u_fd.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86B60C73998F003F840B /* u_fd.cxx */; };
+		4D0F87590C73998F003F840B /* u_fd.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B70C73998F003F840B /* u_fd.hxx */; };
+		4D0F875A0C73998F003F840B /* u_fdmanip.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86B80C73998F003F840B /* u_fdmanip.cxx */; };
+		4D0F875B0C73998F003F840B /* u_fdmanip.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86B90C73998F003F840B /* u_fdmanip.hxx */; };
+		4D0F875C0C73998F003F840B /* u_freezer.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86BA0C73998F003F840B /* u_freezer.cxx */; };
+		4D0F875D0C73998F003F840B /* u_freezer.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86BB0C73998F003F840B /* u_freezer.hxx */; };
+		4D0F875E0C73998F003F840B /* u_gr.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86BC0C73998F003F840B /* u_gr.cxx */; };
+		4D0F875F0C73998F003F840B /* u_gr.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86BD0C73998F003F840B /* u_gr.hxx */; };
+		4D0F87600C73998F003F840B /* u_unify.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F86BE0C73998F003F840B /* u_unify.cxx */; };
+		4D0F87610C73998F003F840B /* u_unify.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F86BF0C73998F003F840B /* u_unify.hxx */; };
+		4D0F8C3D0C74C2D9003F840B /* continue.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C150C74C2D9003F840B /* continue.h */; };
+		4D0F8C3E0C74C2D9003F840B /* patchlvl.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C160C74C2D9003F840B /* patchlvl.h */; };
+		4D0F8C3F0C74C2D9003F840B /* scm.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C170C74C2D9003F840B /* scm.h */; };
+		4D0F8C400C74C2D9003F840B /* scmfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C180C74C2D9003F840B /* scmfig.h */; };
+		4D0F8C410C74C2D9003F840B /* scmflags.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C190C74C2D9003F840B /* scmflags.h */; };
+		4D0F8C420C74C2D9003F840B /* setjump.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D0F8C1A0C74C2D9003F840B /* setjump.h */; };
+		4D0F8C430C74C2D9003F840B /* continue.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C1B0C74C2D9003F840B /* continue.c */; };
+		4D0F8C440C74C2D9003F840B /* crs.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C1C0C74C2D9003F840B /* crs.c */; };
+		4D0F8C460C74C2D9003F840B /* ecrt0.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C1E0C74C2D9003F840B /* ecrt0.c */; };
+		4D0F8C470C74C2D9003F840B /* edline.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C1F0C74C2D9003F840B /* edline.c */; };
+		4D0F8C480C74C2D9003F840B /* eval.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C200C74C2D9003F840B /* eval.c */; };
+		4D0F8C490C74C2D9003F840B /* findexec.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C210C74C2D9003F840B /* findexec.c */; };
+		4D0F8C4B0C74C2D9003F840B /* gsubr.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C230C74C2D9003F840B /* gsubr.c */; };
+		4D0F8C4C0C74C2D9003F840B /* ioext.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C240C74C2D9003F840B /* ioext.c */; };
+		4D0F8C4E0C74C2D9003F840B /* posix.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C260C74C2D9003F840B /* posix.c */; };
+		4D0F8C500C74C2D9003F840B /* ramap.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C280C74C2D9003F840B /* ramap.c */; };
+		4D0F8C510C74C2D9003F840B /* record.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C290C74C2D9003F840B /* record.c */; };
+		4D0F8C520C74C2D9003F840B /* repl.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C2A0C74C2D9003F840B /* repl.c */; };
+		4D0F8C540C74C2D9003F840B /* rope.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C2C0C74C2D9003F840B /* rope.c */; };
+		4D0F8C550C74C2D9003F840B /* sc2.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C2D0C74C2D9003F840B /* sc2.c */; };
+		4D0F8C560C74C2D9003F840B /* scl.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C2E0C74C2D9003F840B /* scl.c */; };
+		4D0F8C580C74C2D9003F840B /* script.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C300C74C2D9003F840B /* script.c */; };
+		4D0F8C590C74C2D9003F840B /* socket.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C310C74C2D9003F840B /* socket.c */; };
+		4D0F8C5A0C74C2D9003F840B /* subr.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C320C74C2D9003F840B /* subr.c */; };
+		4D0F8C5B0C74C2D9003F840B /* sys.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C330C74C2D9003F840B /* sys.c */; };
+		4D0F8C5C0C74C2D9003F840B /* time.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C340C74C2D9003F840B /* time.c */; };
+		4D0F8C620C74C2D9003F840B /* unif.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C3A0C74C2D9003F840B /* unif.c */; };
+		4D0F8C630C74C2D9003F840B /* unix.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C3B0C74C2D9003F840B /* unix.c */; };
+		4D0F8C660C74C415003F840B /* scm.c in Sources */ = {isa = PBXBuildFile; fileRef = 4D0F8C640C74C3F6003F840B /* scm.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4D0F886A0C74C08F003F840B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D0F85E10C739775003F840B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D0F88160C74A755003F840B;
+			remoteInfo = scmflags;
+		};
+		4D0F88710C74C11F003F840B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D0F85E10C739775003F840B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D0F88680C74C052003F840B;
+			remoteInfo = ScmMain;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4D0F86020C73990C003F840B /* libcfuf.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libcfuf.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D0F86070C739916003F840B /* libscm.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libscm.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D0F860E0C73998F003F840B /* b_altparams.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_altparams.cxx; path = ../../core/b_altparams.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F860F0C73998F003F840B /* b_altparams.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_altparams.hxx; path = ../../core/b_altparams.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86100C73998F003F840B /* b_bits.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_bits.cxx; path = ../../core/b_bits.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86110C73998F003F840B /* b_bits.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_bits.hxx; path = ../../core/b_bits.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86120C73998F003F840B /* b_bkclass.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_bkclass.cxx; path = ../../core/b_bkclass.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86130C73998F003F840B /* b_bkclass.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_bkclass.hxx; path = ../../core/b_bkclass.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86140C73998F003F840B /* b_control.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_control.cxx; path = ../../core/b_control.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86150C73998F003F840B /* b_control.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_control.hxx; path = ../../core/b_control.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86160C73998F003F840B /* b_cset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_cset.cxx; path = ../../core/b_cset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86170C73998F003F840B /* b_cset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_cset.hxx; path = ../../core/b_cset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86180C73998F003F840B /* b_cyque.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_cyque.hxx; path = ../../core/b_cyque.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86190C73998F003F840B /* b_debug_tracer.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_debug_tracer.hxx; path = ../../core/b_debug_tracer.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F861A0C73998F003F840B /* b_defs.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_defs.hxx; path = ../../core/b_defs.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F861B0C73998F003F840B /* b_deftypes.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_deftypes.cxx; path = ../../core/b_deftypes.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F861D0C73998F003F840B /* b_deftypes.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_deftypes.hxx; path = ../../core/b_deftypes.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F861F0C73998F003F840B /* b_env.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_env.cxx; path = ../../core/b_env.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86200C73998F003F840B /* b_env.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_env.hxx; path = ../../core/b_env.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86210C73998F003F840B /* b_extfwd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_extfwd.hxx; path = ../../core/b_extfwd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86220C73998F003F840B /* b_fail.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_fail.hxx; path = ../../core/b_fail.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86230C73998F003F840B /* b_fset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_fset.cxx; path = ../../core/b_fset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86240C73998F003F840B /* b_fset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_fset.hxx; path = ../../core/b_fset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86250C73998F003F840B /* b_graphbase.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_graphbase.hxx; path = ../../core/b_graphbase.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86260C73998F003F840B /* b_handle.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_handle.hxx; path = ../../core/b_handle.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86270C73998F003F840B /* b_lexer.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_lexer.cxx; path = ../../core/b_lexer.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86280C73998F003F840B /* b_lexer.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_lexer.hxx; path = ../../core/b_lexer.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86290C73998F003F840B /* b_nodebase.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_nodebase.hxx; path = ../../core/b_nodebase.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F862A0C73998F003F840B /* b_objects.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_objects.cxx; path = ../../core/b_objects.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F862B0C73998F003F840B /* b_objects.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_objects.hxx; path = ../../core/b_objects.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F862C0C73998F003F840B /* b_pattern.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_pattern.cxx; path = ../../core/b_pattern.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F862D0C73998F003F840B /* b_pattern.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_pattern.hxx; path = ../../core/b_pattern.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F862E0C73998F003F840B /* b_predefined.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_predefined.cxx; path = ../../core/b_predefined.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F862F0C73998F003F840B /* b_predefined.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_predefined.hxx; path = ../../core/b_predefined.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86300C73998F003F840B /* b_symbols.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_symbols.hxx; path = ../../core/b_symbols.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86310C73998F003F840B /* b_tokhier.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = b_tokhier.cxx; path = ../../core/b_tokhier.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86320C73998F003F840B /* b_tokhier.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_tokhier.hxx; path = ../../core/b_tokhier.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86330C73998F003F840B /* b_typefwd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = b_typefwd.hxx; path = ../../core/b_typefwd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F863C0C73998F003F840B /* c_altnode.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_altnode.cxx; path = ../../core/c_altnode.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F863D0C73998F003F840B /* c_altnode.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_altnode.hxx; path = ../../core/c_altnode.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F863E0C73998F003F840B /* c_barecmds.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_barecmds.hxx; path = ../../core/c_barecmds.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F863F0C73998F003F840B /* c_barefd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_barefd.cxx; path = ../../core/c_barefd.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86400C73998F003F840B /* c_barefd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_barefd.hxx; path = ../../core/c_barefd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86410C73998F003F840B /* c_baregr.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_baregr.cxx; path = ../../core/c_baregr.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86420C73998F003F840B /* c_baregr.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_baregr.hxx; path = ../../core/c_baregr.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86430C73998F003F840B /* c_branchnode.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_branchnode.cxx; path = ../../core/c_branchnode.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86440C73998F003F840B /* c_branchnode.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_branchnode.hxx; path = ../../core/c_branchnode.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86450C73998F003F840B /* c_cell.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_cell.hxx; path = ../../core/c_cell.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86460C73998F003F840B /* c_cset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_cset.cxx; path = ../../core/c_cset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86470C73998F003F840B /* c_cset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_cset.hxx; path = ../../core/c_cset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86480C73998F003F840B /* c_curloc.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_curloc.cxx; path = ../../core/c_curloc.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86490C73998F003F840B /* c_curloc.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_curloc.hxx; path = ../../core/c_curloc.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F864A0C73998F003F840B /* c_debug.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_debug.cxx; path = ../../core/c_debug.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F864B0C73998F003F840B /* c_debug.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_debug.hxx; path = ../../core/c_debug.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F864C0C73998F003F840B /* c_extcmds.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_extcmds.hxx; path = ../../core/c_extcmds.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F864D0C73998F003F840B /* c_extfd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_extfd.cxx; path = ../../core/c_extfd.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F864E0C73998F003F840B /* c_extfd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_extfd.hxx; path = ../../core/c_extfd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F864F0C73998F003F840B /* c_extgr.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_extgr.cxx; path = ../../core/c_extgr.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86500C73998F003F840B /* c_extgr.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_extgr.hxx; path = ../../core/c_extgr.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86510C73998F003F840B /* c_fdbase.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdbase.cxx; path = ../../core/c_fdbase.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86520C73998F003F840B /* c_fdbase.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdbase.hxx; path = ../../core/c_fdbase.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86530C73998F003F840B /* c_fdcmp.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdcmp.cxx; path = ../../core/c_fdcmp.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86540C73998F003F840B /* c_fdcmp.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdcmp.hxx; path = ../../core/c_fdcmp.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86550C73998F003F840B /* c_fddump.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fddump.cxx; path = ../../core/c_fddump.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86560C73998F003F840B /* c_fddump.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fddump.hxx; path = ../../core/c_fddump.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86570C73998F003F840B /* c_fditerator.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fditerator.cxx; path = ../../core/c_fditerator.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86580C73998F003F840B /* c_fditerator.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fditerator.hxx; path = ../../core/c_fditerator.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86590C73998F003F840B /* c_fdnode.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdnode.cxx; path = ../../core/c_fdnode.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F865A0C73998F003F840B /* c_fdnode.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdnode.hxx; path = ../../core/c_fdnode.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F865B0C73998F003F840B /* c_fdnode2path.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdnode2path.cxx; path = ../../core/c_fdnode2path.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F865C0C73998F003F840B /* c_fdnode2path.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdnode2path.hxx; path = ../../core/c_fdnode2path.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F865D0C73998F003F840B /* c_fdpprint.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdpprint.cxx; path = ../../core/c_fdpprint.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F865E0C73998F003F840B /* c_fdpprint.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdpprint.hxx; path = ../../core/c_fdpprint.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F865F0C73998F003F840B /* c_fdunify.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdunify.cxx; path = ../../core/c_fdunify.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86600C73998F003F840B /* c_fdunify.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdunify.hxx; path = ../../core/c_fdunify.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86610C73998F003F840B /* c_fdwalk.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fdwalk.cxx; path = ../../core/c_fdwalk.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86620C73998F003F840B /* c_fdwalk.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fdwalk.hxx; path = ../../core/c_fdwalk.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86630C73998F003F840B /* c_fset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_fset.cxx; path = ../../core/c_fset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86640C73998F003F840B /* c_fset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_fset.hxx; path = ../../core/c_fset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86650C73998F003F840B /* c_genericset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_genericset.hxx; path = ../../core/c_genericset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86660C73998F003F840B /* c_grdump.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_grdump.cxx; path = ../../core/c_grdump.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86670C73998F003F840B /* c_grdump.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_grdump.hxx; path = ../../core/c_grdump.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86680C73998F003F840B /* c_griterator.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_griterator.cxx; path = ../../core/c_griterator.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86690C73998F003F840B /* c_griterator.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_griterator.hxx; path = ../../core/c_griterator.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F866A0C73998F003F840B /* c_grnode.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_grnode.cxx; path = ../../core/c_grnode.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F866B0C73998F003F840B /* c_grnode.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_grnode.hxx; path = ../../core/c_grnode.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F866C0C73998F003F840B /* c_patnode.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_patnode.cxx; path = ../../core/c_patnode.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F866D0C73998F003F840B /* c_patnode.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_patnode.hxx; path = ../../core/c_patnode.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F866E0C73998F003F840B /* c_pattern.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_pattern.cxx; path = ../../core/c_pattern.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F866F0C73998F003F840B /* c_pattern.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_pattern.hxx; path = ../../core/c_pattern.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86700C73998F003F840B /* c_special.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_special.hxx; path = ../../core/c_special.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86710C73998F003F840B /* c_tkdot.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = c_tkdot.cxx; path = ../../core/c_tkdot.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86720C73998F003F840B /* c_tkdot.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = c_tkdot.hxx; path = ../../core/c_tkdot.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86730C73998F003F840B /* cfuf_bkclass.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_bkclass.cxx; path = ../../core/cfuf_bkclass.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86740C73998F003F840B /* cfuf_bkclass.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_bkclass.hxx; path = ../../core/cfuf_bkclass.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86750C73998F003F840B /* cfuf_fd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_fd.cxx; path = ../../core/cfuf_fd.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86760C73998F003F840B /* cfuf_fd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_fd.hxx; path = ../../core/cfuf_fd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86770C73998F003F840B /* cfuf_grammar.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_grammar.cxx; path = ../../core/cfuf_grammar.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86780C73998F003F840B /* cfuf_grammar.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_grammar.hxx; path = ../../core/cfuf_grammar.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86790C73998F003F840B /* cfuf_misc.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_misc.cxx; path = ../../core/cfuf_misc.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F867A0C73998F003F840B /* cfuf_misc.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_misc.hxx; path = ../../core/cfuf_misc.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F867B0C73998F003F840B /* cfuf_special.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_special.cxx; path = ../../core/cfuf_special.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F867C0C73998F003F840B /* cfuf_special.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_special.hxx; path = ../../core/cfuf_special.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F867D0C73998F003F840B /* cfuf_type.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_type.cxx; path = ../../core/cfuf_type.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F867E0C73998F003F840B /* cfuf_type.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_type.hxx; path = ../../core/cfuf_type.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F867F0C73998F003F840B /* cfuf_typehier.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf_typehier.cxx; path = ../../core/cfuf_typehier.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86800C73998F003F840B /* cfuf_typehier.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf_typehier.hxx; path = ../../core/cfuf_typehier.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86810C73998F003F840B /* cfuf.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = cfuf.cxx; path = ../../core/cfuf.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86820C73998F003F840B /* cfuf.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = cfuf.hxx; path = ../../core/cfuf.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86830C73998F003F840B /* ctrlc.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = ctrlc.cxx; path = ../../core/ctrlc.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86840C73998F003F840B /* ctrlc.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = ctrlc.hxx; path = ../../core/ctrlc.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86870C73998F003F840B /* p_alt.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_alt.cxx; path = ../../core/p_alt.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86880C73998F003F840B /* p_alt.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_alt.hxx; path = ../../core/p_alt.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86890C73998F003F840B /* p_altparams.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_altparams.cxx; path = ../../core/p_altparams.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F868A0C73998F003F840B /* p_altparams.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_altparams.hxx; path = ../../core/p_altparams.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F868B0C73998F003F840B /* p_control.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_control.cxx; path = ../../core/p_control.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F868C0C73998F003F840B /* p_control.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_control.hxx; path = ../../core/p_control.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F868D0C73998F003F840B /* p_cset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_cset.cxx; path = ../../core/p_cset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F868E0C73998F003F840B /* p_cset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_cset.hxx; path = ../../core/p_cset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F868F0C73998F003F840B /* p_external.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_external.cxx; path = ../../core/p_external.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86900C73998F003F840B /* p_external.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_external.hxx; path = ../../core/p_external.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86910C73998F003F840B /* p_fset.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_fset.cxx; path = ../../core/p_fset.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86920C73998F003F840B /* p_fset.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_fset.hxx; path = ../../core/p_fset.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86930C73998F003F840B /* p_misc.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_misc.cxx; path = ../../core/p_misc.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86950C73998F003F840B /* p_objects.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_objects.cxx; path = ../../core/p_objects.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86970C73998F003F840B /* p_objects.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_objects.hxx; path = ../../core/p_objects.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86990C73998F003F840B /* p_parser.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_parser.cxx; path = ../../core/p_parser.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F869B0C73998F003F840B /* p_parser.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_parser.hxx; path = ../../core/p_parser.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F869D0C73998F003F840B /* p_pattern.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_pattern.cxx; path = ../../core/p_pattern.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F869E0C73998F003F840B /* p_pattern.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_pattern.hxx; path = ../../core/p_pattern.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F869F0C73998F003F840B /* p_special.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_special.hxx; path = ../../core/p_special.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A00C73998F003F840B /* p_typeparsers.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = p_typeparsers.hxx; path = ../../core/p_typeparsers.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A10C73998F003F840B /* p_wait.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = p_wait.cxx; path = ../../core/p_wait.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A20C73998F003F840B /* stdcfuf.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = stdcfuf.h; path = ../../core/stdcfuf.h; sourceTree = SOURCE_ROOT; };
+		4D0F86A30C73998F003F840B /* t_base.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = t_base.cxx; path = ../../core/t_base.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A40C73998F003F840B /* t_base.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_base.hxx; path = ../../core/t_base.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A50C73998F003F840B /* t_branch.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = t_branch.cxx; path = ../../core/t_branch.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A60C73998F003F840B /* t_branch.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_branch.hxx; path = ../../core/t_branch.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A70C73998F003F840B /* t_cmd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = t_cmd.cxx; path = ../../core/t_cmd.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A80C73998F003F840B /* t_cmd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_cmd.hxx; path = ../../core/t_cmd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86A90C73998F003F840B /* t_constituent.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = t_constituent.cxx; path = ../../core/t_constituent.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AA0C73998F003F840B /* t_constituent.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_constituent.hxx; path = ../../core/t_constituent.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AB0C73998F003F840B /* t_tracer_l1.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_tracer_l1.hxx; path = ../../core/t_tracer_l1.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AC0C73998F003F840B /* t_tracer_l2.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_tracer_l2.hxx; path = ../../core/t_tracer_l2.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AD0C73998F003F840B /* t_tracer_l3.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_tracer_l3.hxx; path = ../../core/t_tracer_l3.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AE0C73998F003F840B /* t_tracerdefs.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = t_tracerdefs.hxx; path = ../../core/t_tracerdefs.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86AF0C73998F003F840B /* timer.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = timer.cxx; path = ../../core/timer.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B00C73998F003F840B /* timer.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = timer.hxx; path = ../../core/timer.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B10C73998F003F840B /* u_base.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_base.hxx; path = ../../core/u_base.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B20C73998F003F840B /* u_btrv.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_btrv.cxx; path = ../../core/u_btrv.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B30C73998F003F840B /* u_btrv.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_btrv.hxx; path = ../../core/u_btrv.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B40C73998F003F840B /* u_ctrv.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_ctrv.cxx; path = ../../core/u_ctrv.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B50C73998F003F840B /* u_ctrv.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_ctrv.hxx; path = ../../core/u_ctrv.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B60C73998F003F840B /* u_fd.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_fd.cxx; path = ../../core/u_fd.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B70C73998F003F840B /* u_fd.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_fd.hxx; path = ../../core/u_fd.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B80C73998F003F840B /* u_fdmanip.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_fdmanip.cxx; path = ../../core/u_fdmanip.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86B90C73998F003F840B /* u_fdmanip.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_fdmanip.hxx; path = ../../core/u_fdmanip.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BA0C73998F003F840B /* u_freezer.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_freezer.cxx; path = ../../core/u_freezer.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BB0C73998F003F840B /* u_freezer.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_freezer.hxx; path = ../../core/u_freezer.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BC0C73998F003F840B /* u_gr.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_gr.cxx; path = ../../core/u_gr.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BD0C73998F003F840B /* u_gr.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_gr.hxx; path = ../../core/u_gr.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BE0C73998F003F840B /* u_unify.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = u_unify.cxx; path = ../../core/u_unify.cxx; sourceTree = SOURCE_ROOT; };
+		4D0F86BF0C73998F003F840B /* u_unify.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = u_unify.hxx; path = ../../core/u_unify.hxx; sourceTree = SOURCE_ROOT; };
+		4D0F8C150C74C2D9003F840B /* continue.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = continue.h; path = ../../scm5b3/continue.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C160C74C2D9003F840B /* patchlvl.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = patchlvl.h; path = ../../scm5b3/patchlvl.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C170C74C2D9003F840B /* scm.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = scm.h; path = ../../scm5b3/scm.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C180C74C2D9003F840B /* scmfig.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = scmfig.h; path = ../../scm5b3/scmfig.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C190C74C2D9003F840B /* scmflags.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = scmflags.h; path = ../../scm5b3/scmflags.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C1A0C74C2D9003F840B /* setjump.h */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.h; name = setjump.h; path = ../../scm5b3/setjump.h; sourceTree = SOURCE_ROOT; };
+		4D0F8C1B0C74C2D9003F840B /* continue.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = continue.c; path = ../../scm5b3/continue.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C1C0C74C2D9003F840B /* crs.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = crs.c; path = ../../scm5b3/crs.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C1E0C74C2D9003F840B /* ecrt0.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = ecrt0.c; path = ../../scm5b3/ecrt0.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C1F0C74C2D9003F840B /* edline.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = edline.c; path = ../../scm5b3/edline.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C200C74C2D9003F840B /* eval.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = eval.c; path = ../../scm5b3/eval.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C210C74C2D9003F840B /* findexec.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = findexec.c; path = ../../scm5b3/findexec.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C230C74C2D9003F840B /* gsubr.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = gsubr.c; path = ../../scm5b3/gsubr.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C240C74C2D9003F840B /* ioext.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = ioext.c; path = ../../scm5b3/ioext.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C260C74C2D9003F840B /* posix.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = posix.c; path = ../../scm5b3/posix.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C280C74C2D9003F840B /* ramap.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = ramap.c; path = ../../scm5b3/ramap.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C290C74C2D9003F840B /* record.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = record.c; path = ../../scm5b3/record.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C2A0C74C2D9003F840B /* repl.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = repl.c; path = ../../scm5b3/repl.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C2C0C74C2D9003F840B /* rope.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = rope.c; path = ../../scm5b3/rope.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C2D0C74C2D9003F840B /* sc2.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = sc2.c; path = ../../scm5b3/sc2.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C2E0C74C2D9003F840B /* scl.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = scl.c; path = ../../scm5b3/scl.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C300C74C2D9003F840B /* script.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = script.c; path = ../../scm5b3/script.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C310C74C2D9003F840B /* socket.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = socket.c; path = ../../scm5b3/socket.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C320C74C2D9003F840B /* subr.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = subr.c; path = ../../scm5b3/subr.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C330C74C2D9003F840B /* sys.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = sys.c; path = ../../scm5b3/sys.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C340C74C2D9003F840B /* time.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = time.c; path = ../../scm5b3/time.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C3A0C74C2D9003F840B /* unif.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = unif.c; path = ../../scm5b3/unif.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C3B0C74C2D9003F840B /* unix.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = unix.c; path = ../../scm5b3/unix.c; sourceTree = SOURCE_ROOT; };
+		4D0F8C640C74C3F6003F840B /* scm.c */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.c.c; name = scm.c; path = ../../scm5b3/scm.c; sourceTree = SOURCE_ROOT; };
+		4D320A4D0C7646AA005E6C4E /* ScmMain.o */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.objfile"; includeInIndex = 0; path = ScmMain.o; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D0F86000C73990C003F840B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D0F86050C739916003F840B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D0F88670C74C052003F840B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4D0F85DF0C739775003F840B = {
+			isa = PBXGroup;
+			children = (
+				4D0F876F0C739A34003F840B /* cfuf */,
+				4D0F87830C73A020003F840B /* scm */,
+				4D616AA40C75D54F00D215E2 /* ScmMain */,
+				4D320A4D0C7646AA005E6C4E /* ScmMain.o */,
+			);
+			sourceTree = "<group>";
+		};
+		4D0F876F0C739A34003F840B /* cfuf */ = {
+			isa = PBXGroup;
+			children = (
+				4D0F86020C73990C003F840B /* libcfuf.a */,
+				4D0F87710C739A96003F840B /* Sources */,
+			);
+			name = cfuf;
+			sourceTree = "<group>";
+		};
+		4D0F87710C739A96003F840B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4D0F860E0C73998F003F840B /* b_altparams.cxx */,
+				4D0F860F0C73998F003F840B /* b_altparams.hxx */,
+				4D0F86100C73998F003F840B /* b_bits.cxx */,
+				4D0F86110C73998F003F840B /* b_bits.hxx */,
+				4D0F86120C73998F003F840B /* b_bkclass.cxx */,
+				4D0F86130C73998F003F840B /* b_bkclass.hxx */,
+				4D0F86140C73998F003F840B /* b_control.cxx */,
+				4D0F86150C73998F003F840B /* b_control.hxx */,
+				4D0F86160C73998F003F840B /* b_cset.cxx */,
+				4D0F86170C73998F003F840B /* b_cset.hxx */,
+				4D0F86180C73998F003F840B /* b_cyque.hxx */,
+				4D0F86190C73998F003F840B /* b_debug_tracer.hxx */,
+				4D0F861A0C73998F003F840B /* b_defs.hxx */,
+				4D0F861B0C73998F003F840B /* b_deftypes.cxx */,
+				4D0F861D0C73998F003F840B /* b_deftypes.hxx */,
+				4D0F861F0C73998F003F840B /* b_env.cxx */,
+				4D0F86200C73998F003F840B /* b_env.hxx */,
+				4D0F86210C73998F003F840B /* b_extfwd.hxx */,
+				4D0F86220C73998F003F840B /* b_fail.hxx */,
+				4D0F86230C73998F003F840B /* b_fset.cxx */,
+				4D0F86240C73998F003F840B /* b_fset.hxx */,
+				4D0F86250C73998F003F840B /* b_graphbase.hxx */,
+				4D0F86260C73998F003F840B /* b_handle.hxx */,
+				4D0F86270C73998F003F840B /* b_lexer.cxx */,
+				4D0F86280C73998F003F840B /* b_lexer.hxx */,
+				4D0F86290C73998F003F840B /* b_nodebase.hxx */,
+				4D0F862A0C73998F003F840B /* b_objects.cxx */,
+				4D0F862B0C73998F003F840B /* b_objects.hxx */,
+				4D0F862C0C73998F003F840B /* b_pattern.cxx */,
+				4D0F862D0C73998F003F840B /* b_pattern.hxx */,
+				4D0F862E0C73998F003F840B /* b_predefined.cxx */,
+				4D0F862F0C73998F003F840B /* b_predefined.hxx */,
+				4D0F86300C73998F003F840B /* b_symbols.hxx */,
+				4D0F86310C73998F003F840B /* b_tokhier.cxx */,
+				4D0F86320C73998F003F840B /* b_tokhier.hxx */,
+				4D0F86330C73998F003F840B /* b_typefwd.hxx */,
+				4D0F863C0C73998F003F840B /* c_altnode.cxx */,
+				4D0F863D0C73998F003F840B /* c_altnode.hxx */,
+				4D0F863E0C73998F003F840B /* c_barecmds.hxx */,
+				4D0F863F0C73998F003F840B /* c_barefd.cxx */,
+				4D0F86400C73998F003F840B /* c_barefd.hxx */,
+				4D0F86410C73998F003F840B /* c_baregr.cxx */,
+				4D0F86420C73998F003F840B /* c_baregr.hxx */,
+				4D0F86430C73998F003F840B /* c_branchnode.cxx */,
+				4D0F86440C73998F003F840B /* c_branchnode.hxx */,
+				4D0F86450C73998F003F840B /* c_cell.hxx */,
+				4D0F86460C73998F003F840B /* c_cset.cxx */,
+				4D0F86470C73998F003F840B /* c_cset.hxx */,
+				4D0F86480C73998F003F840B /* c_curloc.cxx */,
+				4D0F86490C73998F003F840B /* c_curloc.hxx */,
+				4D0F864A0C73998F003F840B /* c_debug.cxx */,
+				4D0F864B0C73998F003F840B /* c_debug.hxx */,
+				4D0F864C0C73998F003F840B /* c_extcmds.hxx */,
+				4D0F864D0C73998F003F840B /* c_extfd.cxx */,
+				4D0F864E0C73998F003F840B /* c_extfd.hxx */,
+				4D0F864F0C73998F003F840B /* c_extgr.cxx */,
+				4D0F86500C73998F003F840B /* c_extgr.hxx */,
+				4D0F86510C73998F003F840B /* c_fdbase.cxx */,
+				4D0F86520C73998F003F840B /* c_fdbase.hxx */,
+				4D0F86530C73998F003F840B /* c_fdcmp.cxx */,
+				4D0F86540C73998F003F840B /* c_fdcmp.hxx */,
+				4D0F86550C73998F003F840B /* c_fddump.cxx */,
+				4D0F86560C73998F003F840B /* c_fddump.hxx */,
+				4D0F86570C73998F003F840B /* c_fditerator.cxx */,
+				4D0F86580C73998F003F840B /* c_fditerator.hxx */,
+				4D0F86590C73998F003F840B /* c_fdnode.cxx */,
+				4D0F865A0C73998F003F840B /* c_fdnode.hxx */,
+				4D0F865B0C73998F003F840B /* c_fdnode2path.cxx */,
+				4D0F865C0C73998F003F840B /* c_fdnode2path.hxx */,
+				4D0F865D0C73998F003F840B /* c_fdpprint.cxx */,
+				4D0F865E0C73998F003F840B /* c_fdpprint.hxx */,
+				4D0F865F0C73998F003F840B /* c_fdunify.cxx */,
+				4D0F86600C73998F003F840B /* c_fdunify.hxx */,
+				4D0F86610C73998F003F840B /* c_fdwalk.cxx */,
+				4D0F86620C73998F003F840B /* c_fdwalk.hxx */,
+				4D0F86630C73998F003F840B /* c_fset.cxx */,
+				4D0F86640C73998F003F840B /* c_fset.hxx */,
+				4D0F86650C73998F003F840B /* c_genericset.hxx */,
+				4D0F86660C73998F003F840B /* c_grdump.cxx */,
+				4D0F86670C73998F003F840B /* c_grdump.hxx */,
+				4D0F86680C73998F003F840B /* c_griterator.cxx */,
+				4D0F86690C73998F003F840B /* c_griterator.hxx */,
+				4D0F866A0C73998F003F840B /* c_grnode.cxx */,
+				4D0F866B0C73998F003F840B /* c_grnode.hxx */,
+				4D0F866C0C73998F003F840B /* c_patnode.cxx */,
+				4D0F866D0C73998F003F840B /* c_patnode.hxx */,
+				4D0F866E0C73998F003F840B /* c_pattern.cxx */,
+				4D0F866F0C73998F003F840B /* c_pattern.hxx */,
+				4D0F86700C73998F003F840B /* c_special.hxx */,
+				4D0F86710C73998F003F840B /* c_tkdot.cxx */,
+				4D0F86720C73998F003F840B /* c_tkdot.hxx */,
+				4D0F86730C73998F003F840B /* cfuf_bkclass.cxx */,
+				4D0F86740C73998F003F840B /* cfuf_bkclass.hxx */,
+				4D0F86750C73998F003F840B /* cfuf_fd.cxx */,
+				4D0F86760C73998F003F840B /* cfuf_fd.hxx */,
+				4D0F86770C73998F003F840B /* cfuf_grammar.cxx */,
+				4D0F86780C73998F003F840B /* cfuf_grammar.hxx */,
+				4D0F86790C73998F003F840B /* cfuf_misc.cxx */,
+				4D0F867A0C73998F003F840B /* cfuf_misc.hxx */,
+				4D0F867B0C73998F003F840B /* cfuf_special.cxx */,
+				4D0F867C0C73998F003F840B /* cfuf_special.hxx */,
+				4D0F867D0C73998F003F840B /* cfuf_type.cxx */,
+				4D0F867E0C73998F003F840B /* cfuf_type.hxx */,
+				4D0F867F0C73998F003F840B /* cfuf_typehier.cxx */,
+				4D0F86800C73998F003F840B /* cfuf_typehier.hxx */,
+				4D0F86810C73998F003F840B /* cfuf.cxx */,
+				4D0F86820C73998F003F840B /* cfuf.hxx */,
+				4D0F86830C73998F003F840B /* ctrlc.cxx */,
+				4D0F86840C73998F003F840B /* ctrlc.hxx */,
+				4D0F86870C73998F003F840B /* p_alt.cxx */,
+				4D0F86880C73998F003F840B /* p_alt.hxx */,
+				4D0F86890C73998F003F840B /* p_altparams.cxx */,
+				4D0F868A0C73998F003F840B /* p_altparams.hxx */,
+				4D0F868B0C73998F003F840B /* p_control.cxx */,
+				4D0F868C0C73998F003F840B /* p_control.hxx */,
+				4D0F868D0C73998F003F840B /* p_cset.cxx */,
+				4D0F868E0C73998F003F840B /* p_cset.hxx */,
+				4D0F868F0C73998F003F840B /* p_external.cxx */,
+				4D0F86900C73998F003F840B /* p_external.hxx */,
+				4D0F86910C73998F003F840B /* p_fset.cxx */,
+				4D0F86920C73998F003F840B /* p_fset.hxx */,
+				4D0F86930C73998F003F840B /* p_misc.cxx */,
+				4D0F86950C73998F003F840B /* p_objects.cxx */,
+				4D0F86970C73998F003F840B /* p_objects.hxx */,
+				4D0F86990C73998F003F840B /* p_parser.cxx */,
+				4D0F869B0C73998F003F840B /* p_parser.hxx */,
+				4D0F869D0C73998F003F840B /* p_pattern.cxx */,
+				4D0F869E0C73998F003F840B /* p_pattern.hxx */,
+				4D0F869F0C73998F003F840B /* p_special.hxx */,
+				4D0F86A00C73998F003F840B /* p_typeparsers.hxx */,
+				4D0F86A10C73998F003F840B /* p_wait.cxx */,
+				4D0F86A20C73998F003F840B /* stdcfuf.h */,
+				4D0F86A30C73998F003F840B /* t_base.cxx */,
+				4D0F86A40C73998F003F840B /* t_base.hxx */,
+				4D0F86A50C73998F003F840B /* t_branch.cxx */,
+				4D0F86A60C73998F003F840B /* t_branch.hxx */,
+				4D0F86A70C73998F003F840B /* t_cmd.cxx */,
+				4D0F86A80C73998F003F840B /* t_cmd.hxx */,
+				4D0F86A90C73998F003F840B /* t_constituent.cxx */,
+				4D0F86AA0C73998F003F840B /* t_constituent.hxx */,
+				4D0F86AB0C73998F003F840B /* t_tracer_l1.hxx */,
+				4D0F86AC0C73998F003F840B /* t_tracer_l2.hxx */,
+				4D0F86AD0C73998F003F840B /* t_tracer_l3.hxx */,
+				4D0F86AE0C73998F003F840B /* t_tracerdefs.hxx */,
+				4D0F86AF0C73998F003F840B /* timer.cxx */,
+				4D0F86B00C73998F003F840B /* timer.hxx */,
+				4D0F86B10C73998F003F840B /* u_base.hxx */,
+				4D0F86B20C73998F003F840B /* u_btrv.cxx */,
+				4D0F86B30C73998F003F840B /* u_btrv.hxx */,
+				4D0F86B40C73998F003F840B /* u_ctrv.cxx */,
+				4D0F86B50C73998F003F840B /* u_ctrv.hxx */,
+				4D0F86B60C73998F003F840B /* u_fd.cxx */,
+				4D0F86B70C73998F003F840B /* u_fd.hxx */,
+				4D0F86B80C73998F003F840B /* u_fdmanip.cxx */,
+				4D0F86B90C73998F003F840B /* u_fdmanip.hxx */,
+				4D0F86BA0C73998F003F840B /* u_freezer.cxx */,
+				4D0F86BB0C73998F003F840B /* u_freezer.hxx */,
+				4D0F86BC0C73998F003F840B /* u_gr.cxx */,
+				4D0F86BD0C73998F003F840B /* u_gr.hxx */,
+				4D0F86BE0C73998F003F840B /* u_unify.cxx */,
+				4D0F86BF0C73998F003F840B /* u_unify.hxx */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		4D0F87830C73A020003F840B /* scm */ = {
+			isa = PBXGroup;
+			children = (
+				4D0F88740C74C170003F840B /* Sources */,
+				4D0F86070C739916003F840B /* libscm.a */,
+			);
+			name = scm;
+			sourceTree = "<group>";
+		};
+		4D0F88740C74C170003F840B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4D0F8C150C74C2D9003F840B /* continue.h */,
+				4D0F8C160C74C2D9003F840B /* patchlvl.h */,
+				4D0F8C170C74C2D9003F840B /* scm.h */,
+				4D0F8C180C74C2D9003F840B /* scmfig.h */,
+				4D0F8C190C74C2D9003F840B /* scmflags.h */,
+				4D0F8C1A0C74C2D9003F840B /* setjump.h */,
+				4D0F8C1B0C74C2D9003F840B /* continue.c */,
+				4D0F8C1C0C74C2D9003F840B /* crs.c */,
+				4D0F8C1E0C74C2D9003F840B /* ecrt0.c */,
+				4D0F8C1F0C74C2D9003F840B /* edline.c */,
+				4D0F8C200C74C2D9003F840B /* eval.c */,
+				4D0F8C210C74C2D9003F840B /* findexec.c */,
+				4D0F8C230C74C2D9003F840B /* gsubr.c */,
+				4D0F8C240C74C2D9003F840B /* ioext.c */,
+				4D0F8C260C74C2D9003F840B /* posix.c */,
+				4D0F8C280C74C2D9003F840B /* ramap.c */,
+				4D0F8C290C74C2D9003F840B /* record.c */,
+				4D0F8C2A0C74C2D9003F840B /* repl.c */,
+				4D0F8C2C0C74C2D9003F840B /* rope.c */,
+				4D0F8C2D0C74C2D9003F840B /* sc2.c */,
+				4D0F8C2E0C74C2D9003F840B /* scl.c */,
+				4D0F8C300C74C2D9003F840B /* script.c */,
+				4D0F8C310C74C2D9003F840B /* socket.c */,
+				4D0F8C320C74C2D9003F840B /* subr.c */,
+				4D0F8C330C74C2D9003F840B /* sys.c */,
+				4D0F8C340C74C2D9003F840B /* time.c */,
+				4D0F8C3A0C74C2D9003F840B /* unif.c */,
+				4D0F8C3B0C74C2D9003F840B /* unix.c */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		4D616AA40C75D54F00D215E2 /* ScmMain */ = {
+			isa = PBXGroup;
+			children = (
+				4D0F8C640C74C3F6003F840B /* scm.c */,
+			);
+			name = ScmMain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		4D0F85FE0C73990C003F840B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0F86C10C73998F003F840B /* b_altparams.hxx in Headers */,
+				4D0F86C30C73998F003F840B /* b_bits.hxx in Headers */,
+				4D0F86C50C73998F003F840B /* b_bkclass.hxx in Headers */,
+				4D0F86C70C73998F003F840B /* b_control.hxx in Headers */,
+				4D0F86C90C73998F003F840B /* b_cset.hxx in Headers */,
+				4D0F86CA0C73998F003F840B /* b_cyque.hxx in Headers */,
+				4D0F86CB0C73998F003F840B /* b_debug_tracer.hxx in Headers */,
+				4D0F86CC0C73998F003F840B /* b_defs.hxx in Headers */,
+				4D0F86CE0C73998F003F840B /* b_deftypes.hxx in Headers */,
+				4D0F86D00C73998F003F840B /* b_env.hxx in Headers */,
+				4D0F86D10C73998F003F840B /* b_extfwd.hxx in Headers */,
+				4D0F86D20C73998F003F840B /* b_fail.hxx in Headers */,
+				4D0F86D40C73998F003F840B /* b_fset.hxx in Headers */,
+				4D0F86D50C73998F003F840B /* b_graphbase.hxx in Headers */,
+				4D0F86D60C73998F003F840B /* b_handle.hxx in Headers */,
+				4D0F86D80C73998F003F840B /* b_lexer.hxx in Headers */,
+				4D0F86D90C73998F003F840B /* b_nodebase.hxx in Headers */,
+				4D0F86DB0C73998F003F840B /* b_objects.hxx in Headers */,
+				4D0F86DD0C73998F003F840B /* b_pattern.hxx in Headers */,
+				4D0F86DF0C73998F003F840B /* b_predefined.hxx in Headers */,
+				4D0F86E00C73998F003F840B /* b_symbols.hxx in Headers */,
+				4D0F86E20C73998F003F840B /* b_tokhier.hxx in Headers */,
+				4D0F86E30C73998F003F840B /* b_typefwd.hxx in Headers */,
+				4D0F86E50C73998F003F840B /* c_altnode.hxx in Headers */,
+				4D0F86E60C73998F003F840B /* c_barecmds.hxx in Headers */,
+				4D0F86E80C73998F003F840B /* c_barefd.hxx in Headers */,
+				4D0F86EA0C73998F003F840B /* c_baregr.hxx in Headers */,
+				4D0F86EC0C73998F003F840B /* c_branchnode.hxx in Headers */,
+				4D0F86ED0C73998F003F840B /* c_cell.hxx in Headers */,
+				4D0F86EF0C73998F003F840B /* c_cset.hxx in Headers */,
+				4D0F86F10C73998F003F840B /* c_curloc.hxx in Headers */,
+				4D0F86F30C73998F003F840B /* c_debug.hxx in Headers */,
+				4D0F86F40C73998F003F840B /* c_extcmds.hxx in Headers */,
+				4D0F86F60C73998F003F840B /* c_extfd.hxx in Headers */,
+				4D0F86F80C73998F003F840B /* c_extgr.hxx in Headers */,
+				4D0F86FA0C73998F003F840B /* c_fdbase.hxx in Headers */,
+				4D0F86FC0C73998F003F840B /* c_fdcmp.hxx in Headers */,
+				4D0F86FE0C73998F003F840B /* c_fddump.hxx in Headers */,
+				4D0F87000C73998F003F840B /* c_fditerator.hxx in Headers */,
+				4D0F87020C73998F003F840B /* c_fdnode.hxx in Headers */,
+				4D0F87040C73998F003F840B /* c_fdnode2path.hxx in Headers */,
+				4D0F87060C73998F003F840B /* c_fdpprint.hxx in Headers */,
+				4D0F87080C73998F003F840B /* c_fdunify.hxx in Headers */,
+				4D0F870A0C73998F003F840B /* c_fdwalk.hxx in Headers */,
+				4D0F870C0C73998F003F840B /* c_fset.hxx in Headers */,
+				4D0F870D0C73998F003F840B /* c_genericset.hxx in Headers */,
+				4D0F870F0C73998F003F840B /* c_grdump.hxx in Headers */,
+				4D0F87110C73998F003F840B /* c_griterator.hxx in Headers */,
+				4D0F87130C73998F003F840B /* c_grnode.hxx in Headers */,
+				4D0F87150C73998F003F840B /* c_patnode.hxx in Headers */,
+				4D0F87170C73998F003F840B /* c_pattern.hxx in Headers */,
+				4D0F87180C73998F003F840B /* c_special.hxx in Headers */,
+				4D0F871A0C73998F003F840B /* c_tkdot.hxx in Headers */,
+				4D0F871C0C73998F003F840B /* cfuf_bkclass.hxx in Headers */,
+				4D0F871E0C73998F003F840B /* cfuf_fd.hxx in Headers */,
+				4D0F87200C73998F003F840B /* cfuf_grammar.hxx in Headers */,
+				4D0F87220C73998F003F840B /* cfuf_misc.hxx in Headers */,
+				4D0F87240C73998F003F840B /* cfuf_special.hxx in Headers */,
+				4D0F87260C73998F003F840B /* cfuf_type.hxx in Headers */,
+				4D0F87280C73998F003F840B /* cfuf_typehier.hxx in Headers */,
+				4D0F872A0C73998F003F840B /* cfuf.hxx in Headers */,
+				4D0F872C0C73998F003F840B /* ctrlc.hxx in Headers */,
+				4D0F872F0C73998F003F840B /* p_alt.hxx in Headers */,
+				4D0F87310C73998F003F840B /* p_altparams.hxx in Headers */,
+				4D0F87330C73998F003F840B /* p_control.hxx in Headers */,
+				4D0F87350C73998F003F840B /* p_cset.hxx in Headers */,
+				4D0F87370C73998F003F840B /* p_external.hxx in Headers */,
+				4D0F87390C73998F003F840B /* p_fset.hxx in Headers */,
+				4D0F873C0C73998F003F840B /* p_objects.hxx in Headers */,
+				4D0F873E0C73998F003F840B /* p_parser.hxx in Headers */,
+				4D0F87400C73998F003F840B /* p_pattern.hxx in Headers */,
+				4D0F87410C73998F003F840B /* p_special.hxx in Headers */,
+				4D0F87420C73998F003F840B /* p_typeparsers.hxx in Headers */,
+				4D0F87440C73998F003F840B /* stdcfuf.h in Headers */,
+				4D0F87460C73998F003F840B /* t_base.hxx in Headers */,
+				4D0F87480C73998F003F840B /* t_branch.hxx in Headers */,
+				4D0F874A0C73998F003F840B /* t_cmd.hxx in Headers */,
+				4D0F874C0C73998F003F840B /* t_constituent.hxx in Headers */,
+				4D0F874D0C73998F003F840B /* t_tracer_l1.hxx in Headers */,
+				4D0F874E0C73998F003F840B /* t_tracer_l2.hxx in Headers */,
+				4D0F874F0C73998F003F840B /* t_tracer_l3.hxx in Headers */,
+				4D0F87500C73998F003F840B /* t_tracerdefs.hxx in Headers */,
+				4D0F87520C73998F003F840B /* timer.hxx in Headers */,
+				4D0F87530C73998F003F840B /* u_base.hxx in Headers */,
+				4D0F87550C73998F003F840B /* u_btrv.hxx in Headers */,
+				4D0F87570C73998F003F840B /* u_ctrv.hxx in Headers */,
+				4D0F87590C73998F003F840B /* u_fd.hxx in Headers */,
+				4D0F875B0C73998F003F840B /* u_fdmanip.hxx in Headers */,
+				4D0F875D0C73998F003F840B /* u_freezer.hxx in Headers */,
+				4D0F875F0C73998F003F840B /* u_gr.hxx in Headers */,
+				4D0F87610C73998F003F840B /* u_unify.hxx in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D0F86030C739916003F840B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0F8C3D0C74C2D9003F840B /* continue.h in Headers */,
+				4D0F8C3E0C74C2D9003F840B /* patchlvl.h in Headers */,
+				4D0F8C3F0C74C2D9003F840B /* scm.h in Headers */,
+				4D0F8C400C74C2D9003F840B /* scmfig.h in Headers */,
+				4D0F8C410C74C2D9003F840B /* scmflags.h in Headers */,
+				4D0F8C420C74C2D9003F840B /* setjump.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		4D0F86010C73990C003F840B /* cfuf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D0F86080C739934003F840B /* Build configuration list for PBXNativeTarget "cfuf" */;
+			buildPhases = (
+				4D0F85FE0C73990C003F840B /* Headers */,
+				4D0F85FF0C73990C003F840B /* Sources */,
+				4D0F86000C73990C003F840B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = cfuf;
+			productName = cfuf;
+			productReference = 4D0F86020C73990C003F840B /* libcfuf.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		4D0F86060C739916003F840B /* scm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D0F860B0C739934003F840B /* Build configuration list for PBXNativeTarget "scm" */;
+			buildPhases = (
+				4D0F86030C739916003F840B /* Headers */,
+				4D0F86040C739916003F840B /* Sources */,
+				4D0F86050C739916003F840B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4D0F88720C74C11F003F840B /* PBXTargetDependency */,
+			);
+			name = scm;
+			productName = scm;
+			productReference = 4D0F86070C739916003F840B /* libscm.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		4D0F88680C74C052003F840B /* ScmMain */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D0F886C0C74C0AE003F840B /* Build configuration list for PBXNativeTarget "ScmMain" */;
+			buildPhases = (
+				4D0F88660C74C052003F840B /* Sources */,
+				4D0F88670C74C052003F840B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4D0F886B0C74C08F003F840B /* PBXTargetDependency */,
+			);
+			name = ScmMain;
+			productName = ScmMain;
+			productReference = 4D320A4D0C7646AA005E6C4E /* ScmMain.o */;
+			productType = "com.apple.product-type.objfile";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D0F85E10C739775003F840B /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 4D0F85E20C739775003F840B /* Build configuration list for PBXProject "core" */;
+			hasScannedForEncodings = 0;
+			mainGroup = 4D0F85DF0C739775003F840B;
+			productRefGroup = 4D0F85DF0C739775003F840B;
+			projectDirPath = "";
+			targets = (
+				4D0F86010C73990C003F840B /* cfuf */,
+				4D0F86060C739916003F840B /* scm */,
+				4D0F88160C74A755003F840B /* scmflags */,
+				4D0F88680C74C052003F840B /* ScmMain */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4D0F88150C74A755003F840B /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "INITDIR=`cd $PROJECT_DIR/../../../scm/toplevel;pwd`\nNEWFLAGS=$TEMP_ROOT/newflags.h\nSCMFLAGS=`cd $PROJECT_DIR/../../scm5b3;pwd`/scmflags.h\n\necho \"#define IMPLINIT \\\"$INITDIR/Init.scm\\\"\" > $NEWFLAGS\necho \"#define CAUTIOUS\" >> $NEWFLAGS\necho \"#define BIGNUMS\" >> $NEWFLAGS\necho \"#define ARRAYS\" >> $NEWFLAGS\necho \"#define FLOATS\" >> $NEWFLAGS\necho \"#define ENGNOT\" >> $NEWFLAGS\necho \"#define CCLO\" >> $NEWFLAGS\necho \"#define ENGNOT\" >> $NEWFLAGS\necho \"#define MACRO\" >> $NEWFLAGS\necho \"#define TICKS\" >> $NEWFLAGS\nif diff -q $NEWFLAGS $SCMFLAGS; then \n  rm $NEWFLAGS\nelse \n  mv $NEWFLAGS $SCMFLAGS\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4D0F85FF0C73990C003F840B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0F86C00C73998F003F840B /* b_altparams.cxx in Sources */,
+				4D0F86C20C73998F003F840B /* b_bits.cxx in Sources */,
+				4D0F86C40C73998F003F840B /* b_bkclass.cxx in Sources */,
+				4D0F86C60C73998F003F840B /* b_control.cxx in Sources */,
+				4D0F86C80C73998F003F840B /* b_cset.cxx in Sources */,
+				4D0F86CD0C73998F003F840B /* b_deftypes.cxx in Sources */,
+				4D0F86CF0C73998F003F840B /* b_env.cxx in Sources */,
+				4D0F86D30C73998F003F840B /* b_fset.cxx in Sources */,
+				4D0F86D70C73998F003F840B /* b_lexer.cxx in Sources */,
+				4D0F86DA0C73998F003F840B /* b_objects.cxx in Sources */,
+				4D0F86DC0C73998F003F840B /* b_pattern.cxx in Sources */,
+				4D0F86DE0C73998F003F840B /* b_predefined.cxx in Sources */,
+				4D0F86E10C73998F003F840B /* b_tokhier.cxx in Sources */,
+				4D0F86E40C73998F003F840B /* c_altnode.cxx in Sources */,
+				4D0F86E70C73998F003F840B /* c_barefd.cxx in Sources */,
+				4D0F86E90C73998F003F840B /* c_baregr.cxx in Sources */,
+				4D0F86EB0C73998F003F840B /* c_branchnode.cxx in Sources */,
+				4D0F86EE0C73998F003F840B /* c_cset.cxx in Sources */,
+				4D0F86F00C73998F003F840B /* c_curloc.cxx in Sources */,
+				4D0F86F20C73998F003F840B /* c_debug.cxx in Sources */,
+				4D0F86F50C73998F003F840B /* c_extfd.cxx in Sources */,
+				4D0F86F70C73998F003F840B /* c_extgr.cxx in Sources */,
+				4D0F86F90C73998F003F840B /* c_fdbase.cxx in Sources */,
+				4D0F86FB0C73998F003F840B /* c_fdcmp.cxx in Sources */,
+				4D0F86FD0C73998F003F840B /* c_fddump.cxx in Sources */,
+				4D0F86FF0C73998F003F840B /* c_fditerator.cxx in Sources */,
+				4D0F87010C73998F003F840B /* c_fdnode.cxx in Sources */,
+				4D0F87030C73998F003F840B /* c_fdnode2path.cxx in Sources */,
+				4D0F87050C73998F003F840B /* c_fdpprint.cxx in Sources */,
+				4D0F87070C73998F003F840B /* c_fdunify.cxx in Sources */,
+				4D0F87090C73998F003F840B /* c_fdwalk.cxx in Sources */,
+				4D0F870B0C73998F003F840B /* c_fset.cxx in Sources */,
+				4D0F870E0C73998F003F840B /* c_grdump.cxx in Sources */,
+				4D0F87100C73998F003F840B /* c_griterator.cxx in Sources */,
+				4D0F87120C73998F003F840B /* c_grnode.cxx in Sources */,
+				4D0F87140C73998F003F840B /* c_patnode.cxx in Sources */,
+				4D0F87160C73998F003F840B /* c_pattern.cxx in Sources */,
+				4D0F87190C73998F003F840B /* c_tkdot.cxx in Sources */,
+				4D0F871B0C73998F003F840B /* cfuf_bkclass.cxx in Sources */,
+				4D0F871D0C73998F003F840B /* cfuf_fd.cxx in Sources */,
+				4D0F871F0C73998F003F840B /* cfuf_grammar.cxx in Sources */,
+				4D0F87210C73998F003F840B /* cfuf_misc.cxx in Sources */,
+				4D0F87230C73998F003F840B /* cfuf_special.cxx in Sources */,
+				4D0F87250C73998F003F840B /* cfuf_type.cxx in Sources */,
+				4D0F87270C73998F003F840B /* cfuf_typehier.cxx in Sources */,
+				4D0F87290C73998F003F840B /* cfuf.cxx in Sources */,
+				4D0F872B0C73998F003F840B /* ctrlc.cxx in Sources */,
+				4D0F872E0C73998F003F840B /* p_alt.cxx in Sources */,
+				4D0F87300C73998F003F840B /* p_altparams.cxx in Sources */,
+				4D0F87320C73998F003F840B /* p_control.cxx in Sources */,
+				4D0F87340C73998F003F840B /* p_cset.cxx in Sources */,
+				4D0F87360C73998F003F840B /* p_external.cxx in Sources */,
+				4D0F87380C73998F003F840B /* p_fset.cxx in Sources */,
+				4D0F873A0C73998F003F840B /* p_misc.cxx in Sources */,
+				4D0F873B0C73998F003F840B /* p_objects.cxx in Sources */,
+				4D0F873D0C73998F003F840B /* p_parser.cxx in Sources */,
+				4D0F873F0C73998F003F840B /* p_pattern.cxx in Sources */,
+				4D0F87430C73998F003F840B /* p_wait.cxx in Sources */,
+				4D0F87450C73998F003F840B /* t_base.cxx in Sources */,
+				4D0F87470C73998F003F840B /* t_branch.cxx in Sources */,
+				4D0F87490C73998F003F840B /* t_cmd.cxx in Sources */,
+				4D0F874B0C73998F003F840B /* t_constituent.cxx in Sources */,
+				4D0F87510C73998F003F840B /* timer.cxx in Sources */,
+				4D0F87540C73998F003F840B /* u_btrv.cxx in Sources */,
+				4D0F87560C73998F003F840B /* u_ctrv.cxx in Sources */,
+				4D0F87580C73998F003F840B /* u_fd.cxx in Sources */,
+				4D0F875A0C73998F003F840B /* u_fdmanip.cxx in Sources */,
+				4D0F875C0C73998F003F840B /* u_freezer.cxx in Sources */,
+				4D0F875E0C73998F003F840B /* u_gr.cxx in Sources */,
+				4D0F87600C73998F003F840B /* u_unify.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D0F86040C739916003F840B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0F8C430C74C2D9003F840B /* continue.c in Sources */,
+				4D0F8C440C74C2D9003F840B /* crs.c in Sources */,
+				4D0F8C460C74C2D9003F840B /* ecrt0.c in Sources */,
+				4D0F8C470C74C2D9003F840B /* edline.c in Sources */,
+				4D0F8C480C74C2D9003F840B /* eval.c in Sources */,
+				4D0F8C490C74C2D9003F840B /* findexec.c in Sources */,
+				4D0F8C4B0C74C2D9003F840B /* gsubr.c in Sources */,
+				4D0F8C4C0C74C2D9003F840B /* ioext.c in Sources */,
+				4D0F8C4E0C74C2D9003F840B /* posix.c in Sources */,
+				4D0F8C500C74C2D9003F840B /* ramap.c in Sources */,
+				4D0F8C510C74C2D9003F840B /* record.c in Sources */,
+				4D0F8C520C74C2D9003F840B /* repl.c in Sources */,
+				4D0F8C540C74C2D9003F840B /* rope.c in Sources */,
+				4D0F8C550C74C2D9003F840B /* sc2.c in Sources */,
+				4D0F8C560C74C2D9003F840B /* scl.c in Sources */,
+				4D0F8C580C74C2D9003F840B /* script.c in Sources */,
+				4D0F8C590C74C2D9003F840B /* socket.c in Sources */,
+				4D0F8C5A0C74C2D9003F840B /* subr.c in Sources */,
+				4D0F8C5B0C74C2D9003F840B /* sys.c in Sources */,
+				4D0F8C5C0C74C2D9003F840B /* time.c in Sources */,
+				4D0F8C620C74C2D9003F840B /* unif.c in Sources */,
+				4D0F8C630C74C2D9003F840B /* unix.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4D0F88660C74C052003F840B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0F8C660C74C415003F840B /* scm.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4D0F886B0C74C08F003F840B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D0F88160C74A755003F840B /* scmflags */;
+			targetProxy = 4D0F886A0C74C08F003F840B /* PBXContainerItemProxy */;
+		};
+		4D0F88720C74C11F003F840B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D0F88680C74C052003F840B /* ScmMain */;
+			targetProxy = 4D0F88710C74C11F003F840B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4D0F85E30C739775003F840B /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				WARNING_CFLAGS = "-Wno-deprecated";
+			};
+			name = debug;
+		};
+		4D0F85E40C739775003F840B /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+				);
+				WARNING_CFLAGS = "-Wno-deprecated";
+			};
+			name = release;
+		};
+		4D0F86090C739934003F840B /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INSTALL_PATH = /usr/local/lib;
+				PREBINDING = NO;
+				PRODUCT_NAME = cfuf;
+				ZERO_LINK = YES;
+			};
+			name = debug;
+		};
+		4D0F860A0C739934003F840B /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = /usr/local/lib;
+				PREBINDING = NO;
+				PRODUCT_NAME = cfuf;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4D0F860C0C739934003F840B /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+				);
+				INSTALL_PATH = /usr/local/lib;
+				OTHER_LDFLAGS = "$(CONFIGURATION_TEMP_DIR)/ScmMain.build/Objects-normal/$(CURRENT_ARCH)/scm.o";
+				PREBINDING = NO;
+				PRODUCT_NAME = scm;
+				WARNING_CFLAGS = "";
+				ZERO_LINK = YES;
+			};
+			name = debug;
+		};
+		4D0F860D0C739934003F840B /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+				);
+				INSTALL_PATH = /usr/local/lib;
+				OTHER_LDFLAGS = "$(CONFIGURATION_TEMP_DIR)/ScmMain.build/Objects-normal/$(CURRENT_ARCH)/scm.o";
+				PREBINDING = NO;
+				PRODUCT_NAME = scm;
+				WARNING_CFLAGS = "";
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4D0F88180C74A788003F840B /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				PRODUCT_NAME = scmflags;
+			};
+			name = debug;
+		};
+		4D0F88190C74A788003F840B /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				PRODUCT_NAME = scmflags;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4D0F886D0C74C0AE003F840B /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+					"$(GCC_PREPROCESSOR_DEFINITIONS_QUOTED_1)",
+					"$(GCC_PREPROCESSOR_DEFINITIONS_QUOTED_2)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS_QUOTED_1 = "INITS='init_ramap();init_gsubr();init_crs();init_socket();init_posix();init_unix();init_sc2();init_record();init_ioext();init_cfuf()'";
+				GCC_PREPROCESSOR_DEFINITIONS_QUOTED_2 = "COMPILED_INITS='init_edline()'";
+				INSTALL_PATH = /usr/local/lib;
+				PREBINDING = NO;
+				PRODUCT_NAME = ScmMain;
+				WARNING_CFLAGS = "";
+			};
+			name = debug;
+		};
+		4D0F886E0C74C0AE003F840B /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_MODEL_TUNING = G5;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					unix,
+					freebsd,
+					"$(GCC_PREPROCESSOR_DEFINITIONS_QUOTED_1)",
+					"$(GCC_PREPROCESSOR_DEFINITIONS_QUOTED_2)",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS_QUOTED_1 = "INITS='init_ramap();init_gsubr();init_crs();init_socket();init_posix();init_unix();init_sc2();init_record();init_ioext();init_cfuf()'";
+				GCC_PREPROCESSOR_DEFINITIONS_QUOTED_2 = "COMPILED_INITS='init_edline()'";
+				INSTALL_PATH = /usr/local/lib;
+				PREBINDING = NO;
+				PRODUCT_NAME = ScmMain;
+				WARNING_CFLAGS = "";
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4D0F85E20C739775003F840B /* Build configuration list for PBXProject "core" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D0F85E30C739775003F840B /* debug */,
+				4D0F85E40C739775003F840B /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4D0F86080C739934003F840B /* Build configuration list for PBXNativeTarget "cfuf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D0F86090C739934003F840B /* debug */,
+				4D0F860A0C739934003F840B /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4D0F860B0C739934003F840B /* Build configuration list for PBXNativeTarget "scm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D0F860C0C739934003F840B /* debug */,
+				4D0F860D0C739934003F840B /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4D0F88170C74A788003F840B /* Build configuration list for PBXAggregateTarget "scmflags" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D0F88180C74A788003F840B /* debug */,
+				4D0F88190C74A788003F840B /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4D0F886C0C74C0AE003F840B /* Build configuration list for PBXNativeTarget "ScmMain" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D0F886D0C74C0AE003F840B /* debug */,
+				4D0F886E0C74C0AE003F840B /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D0F85E10C739775003F840B /* Project object */;
+}

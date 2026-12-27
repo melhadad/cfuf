@@ -1,0 +1,47 @@
+(define gr
+  '((alt top-level-cat
+         (((cat clause)
+           (1 {^ partic agent})
+           (3 {^ partic pd})
+           (partic ((agent given)
+                    (agent ((cat np)))
+                    (pd ((cat common)))))
+           (pattern (dots 1 dots 3 dots stop)))
+       
+          ((cat #(under np))
+           (pattern (d head))
+           (i ((g {^ ^ g})))
+           (head ((lex {^ ^ lex})))
+           (d ((cat det)))
+           (alt np-type 
+                (((cat common))
+                 ((cat pronoun)
+                  (cset ((- head)))
+                  (head ((cat pronoun)))
+                  (i ((alt (((g neuter))
+                            ((g masculine)))))))))
+           (alt pr 
+                (((pr given)
+                  (possessive yes)
+                  (d ((pr {^ ^ pr})
+                      (possessive yes))))
+                 ((pr none)
+                  (possessive no)))))
+          
+          ((cat det)
+           (pattern (dots det dots))
+           (alt det-type 
+                (((cat article-det)
+                  (possessive no)
+                  (det ((cat article))))
+                 ((cat possessive-det)
+                  (possessive #(under yes))
+                  (pr {^ det})
+                  (pr ((alt (((g #(under masculine))
+                              (lex "his"))
+                             ((g neuter)
+                              (lex "its"))))))))))
+          
+          ((cat article))
+          ((cat pronoun))
+          ))))

@@ -1,0 +1,8 @@
+CFG=release
+INC=
+OBJ_ROOT=/tmp/$(USER)/obj/
+PRODUCT_ROOT=/tmp/$(USER)/cfuf/bin/
+DEFINES=
+CFLAGS=-g -O2
+CXXFLAGS=-g -O2 -Wno-deprecated
+

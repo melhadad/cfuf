@@ -1,0 +1,6 @@
+(cfuf:reset-types 10)
+(cfuf:define-feature-type 'pronoun '(personal-pronoun question-pronoun))
+(cfuf:define-feature-type 'interrogative '(yes-no wh))
+(cfuf:realize-types)
+(cfuf:clear-bk-class)
+(load gr-file)

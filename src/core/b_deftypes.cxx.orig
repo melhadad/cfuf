@@ -1,0 +1,366 @@
+#include "b_objects.hxx"
+#include "b_tokhier.hxx"
+#include "b_nodebase.hxx"
+
+#include <typeinfo>
+////////////////////////////////////////////////////////////////////////////////
+// Fail objects for various types of unification failures.
+//
+
+// Returned when unification of a normal and a special types failed.
+class NSFail:public Fail{
+public:
+  NSFail(const hCType& normal,const hCType& special):m_normal(normal),m_special(special){}
+  string GetDesc() const;
+private:
+  hCType m_normal;
+  hCType m_special;
+};
+
+// Returned when unification of the internal and under types failed.
+// I do not want this case caught along with the previous (internal and normal).
+class IUFail:public Fail{
+public:
+  explicit IUFail(const hCUnderType& type):m_type(type){}
+  string GetDesc() const;
+private:
+  hCUnderType m_type;
+};
+
+// Returned when unification of the internal and given types failed.
+class IGFail:public Fail{
+public:
+  bool IsInternalGiven() const { return true; }
+  string GetDesc() const;
+};
+
+// Returned when unification failed because a feature was not given.
+class GivenFail:public Fail{
+public:
+  GivenFail(const hCType& given,const hCType& normal):m_given(given),m_normal(normal){}
+  string GetDesc() const;
+private:
+  hCType m_given,m_normal;
+};
+
+// ------------------------------------------------------------------------
+//       | NIL   ANY  GIVEN  NONE  X1
+// ------+------------------------------------
+// NIL   | NIL   ANY  FAIL   NONE  X1
+// ANY   | ANY   ANY  ANY    FAIL  X1
+// GIVEN | FAIL  ANY  FAIL   FAIL  X1
+// NONE  | NONE  FAIL FAIL   NONE  FAIL
+// X2    | X2    X2   X2     FAIL  u(X1,X2)  <-- use type hierarchy.
+
+static CFDNodeBase *node_this,*node_type;
+////////////////////////////////////////////////////////////////////////////////////
+// CType methods
+//
+ret::utype_t CType::unify_with_special(const hCType& type,CFDNodeBase *,CFDNodeBase *)
+{
+  return new SSFail(this,type.pointee());
+}
+ret::utype_t CType::unify_with_internal(const hCInternalType& type)   { return new NSFail(type.pointee(),this); }
+ret::utype_t CType::unify_with_under(const hCUnderType& type)         { return new NSFail(type.pointee(),this); }
+ret::utype_t CType::unify_with_quoted(const hCQuotedType& type)       { return new NSFail(type.pointee(),this); }
+ret::utype_t CType::unify_with_atom(const hCAtomType& type)           { return new NSFail(type.pointee(),this); }
+ret::utype_t CType::unify_with_none(const hCNoneType& type)           { return new NSFail(type.pointee(),this); }
+ret::utype_t CType::unify_with_nil(const hCNilType&)
+{
+  return unify_with_special(g_pTheEnv->nil(),node_this,node_type);
+}
+ret::utype_t CType::unify_with_any(const hCAnyType&)
+{
+  return unify_with_special(g_pTheEnv->nil(),node_this,node_type);
+}
+ret::utype_t CType::unify_with_given(const hCGivenType&)
+{
+  return unify_with_special(g_pTheEnv->nil(),node_this,node_type);
+}
+// By default unify assumes that both types are special
+ret::utype_t CType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_special(this,n1,n2);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CNormalType methods
+//
+// By default unification of a normal and a special types fails.
+ret::utype_t CNormalType::unify_with_special(const hCType& type,CFDNodeBase *,CFDNodeBase *)
+{
+  return new NSFail(this,type.pointee());
+}
+ret::utype_t CNormalType::unify_with_internal(const hCInternalType& type)    { return new INFail(this); }
+ret::utype_t CNormalType::unify_with_nil(const hCNilType& type)              { return ret::utype_t(this); }
+ret::utype_t CNormalType::unify_with_any(const hCAnyType& type)              { return ret::utype_t(this); }
+ret::utype_t CNormalType::unify_with_none(const hCNoneType& type)            { return new NNFail(type.pointee(),this); }
+ret::utype_t CNormalType::unify_with_quoted(const hCQuotedType& type)        { return new NNFail(this,type.pointee()); }
+// By default, unification of a normal and the given type succeeds
+// if either the GIVEN semantics are old (not correct) or the normal type
+// in question comes from the input.
+ret::utype_t CNormalType::unify_with_given(const hCGivenType& type)
+{
+  bool input_this = node_this ? node_this->input() : g_pTheEnv->IsInput();
+  if (!input_this && g_pTheEnv->m_bCorrectGiven) return new GivenFail(type.pointee(),this);
+  return ret::utype_t(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CInternalType methods
+//
+// An internal type can have one of the two possible titles - nil or any.
+// Result of the unification of two internal types is another internal type.
+// It title is nil iff both titles are nil.
+ret::utype_t CInternalType::unify_with_internal(const hCInternalType& type)
+{
+  token_t new_title = (m_title == type->m_title) ? m_title : Predefined::any;
+  if (m_title == new_title) return ret::utype_t(this);
+  return ret::utype_t(type.pointee());
+}
+ret::utype_t CInternalType::unify_with_under(const hCUnderType& type)        { return new IUFail(type); }
+ret::utype_t CInternalType::unify_with_quoted(const hCQuotedType& type)      { return new INFail(type.pointee()); }
+ret::utype_t CInternalType::unify_with_atom(const hCAtomType& type)          { return new INFail(type.pointee()); }
+ret::utype_t CInternalType::unify_with_none(const hCNoneType& type)          { return new INFail(type.pointee()); }
+ret::utype_t CInternalType::unify_with_given(const hCGivenType&)             { return new IGFail(); }
+ret::utype_t CInternalType::unify_with_any(const hCAnyType& type)
+{
+  if (m_title == Predefined::any) return ret::utype_t(this);
+  return g_pTheEnv->internal(1);
+}
+ret::utype_t CInternalType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_internal(this);
+}
+string CInternalType::toString() const
+{
+  return TOK2STR(Predefined::internal);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CQuotedType methods
+//
+ret::utype_t CQuotedType::unify_with_quoted(const hCQuotedType& type)
+{
+  if (m_title != type->m_title) return new NNFail(this,type.pointee());
+  return ret::utype_t(this);
+}
+ret::utype_t CQuotedType::unify_with_under(const hCUnderType& type)  { return new NNFail(this,type.pointee()); }
+ret::utype_t CQuotedType::unify_with_atom(const hCAtomType& type)    { return new NNFail(this,type.pointee()); }
+ret::utype_t CQuotedType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_quoted(this);
+}
+string CQuotedType::toString() const
+{
+  string str;
+  return str << '"' << m_title << '"';
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CUnderType methods
+//
+ret::utype_t CUnderType::unify_with_under(const hCUnderType& type)
+{
+  ret::utoken_t glb=g_pTheTokhier->get_glb(m_title,type->m_title);
+  if (glb.fail) return glb.fail;
+  if (!glb.val) return new NNFail(this,type.pointee());
+  bool strict = (m_strict != type->m_strict) ?
+    (m_strict ? (glb.val == m_title) : (glb.val == type->m_title)) : m_strict;
+  return ret::utype_t(new CUnderType(strict,glb.val));
+}
+ret::utype_t CUnderType::unify_with_atom(const hCAtomType& type)
+{
+  ret::utoken_t glb=g_pTheTokhier->get_glb(m_title,type->title());
+  if (glb.fail) return glb.fail;
+  if (!glb.val || glb.val != type->title() || (glb.val == m_title && m_strict))
+    return new NNFail(this,type.pointee());
+  return ret::utype_t(type.pointee());
+}
+ret::utype_t CUnderType::unify_with_internal(const hCInternalType&)  { return new IUFail(this); }
+ret::utype_t CUnderType::unify_with_nil(const hCNilType& type)       { return new GivenFail(this,type.pointee()); }
+ret::utype_t CUnderType::unify_with_any(const hCAnyType& type)       { return new GivenFail(this,type.pointee()); }
+ret::utype_t CUnderType::unify_with_given(const hCGivenType& type)   { return new GivenFail(this,type.pointee()); }
+ret::utype_t CUnderType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_under(this);
+}
+string CUnderType::toString() const
+{
+  string str;
+  return str << "#(" << (m_strict ? "sunder" : "under") << " " << m_title << ")";
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CAtomType methods
+//
+ret::utype_t CAtomType::unify_with_under(const hCUnderType& type)
+{
+  node_this = node_type;
+  return type->unify_with_atom(this);   // redirect the request to the under type
+}
+ret::utype_t CAtomType::unify_with_atom(const hCAtomType& type)
+{
+  ret::utoken_t glb=g_pTheTokhier->get_glb(m_title,type->m_title);
+  if (glb.fail) return glb.fail;
+  if (!glb.val) return new NNFail(this,type.pointee());
+  return ret::utype_t(new CAtomType(glb.val));
+}
+ret::utype_t CAtomType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_atom(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CNoneType methods
+//
+ret::utype_t CNoneType::unify_with_under(const hCUnderType& type)     { return new NNFail(this,type.pointee()); }
+ret::utype_t CNoneType::unify_with_atom(const hCAtomType& type)       { return new NNFail(this,type.pointee()); }
+ret::utype_t CNoneType::unify_with_any(const hCAnyType& type)         { return new NNFail(this,type.pointee()); }
+ret::utype_t CNoneType::unify_with_given(const hCGivenType& type)     { return new GivenFail(type.pointee(),this); }
+ret::utype_t CNoneType::unify_with_none(const hCNoneType&)            { return ret::utype_t(this); }
+ret::utype_t CNoneType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_none(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CNilType methods
+//
+ret::utype_t CNilType::unify_with_special(const hCType& type,CFDNodeBase *,CFDNodeBase *)
+{
+  return type->unify_with_special(g_pTheEnv->nil(),node_type,node_this);
+}
+ret::utype_t CNilType::unify_with_under(const hCUnderType& type)      { return new GivenFail(type.pointee(),this); }
+ret::utype_t CNilType::unify_with_quoted(const hCQuotedType& type)    { return ret::utype_t(type.pointee()); }
+ret::utype_t CNilType::unify_with_atom(const hCAtomType& type)        { return ret::utype_t(type.pointee()); }
+ret::utype_t CNilType::unify_with_internal(const hCInternalType& type){ return ret::utype_t(type.pointee()); }
+ret::utype_t CNilType::unify_with_none(const hCNoneType& type)        { return ret::utype_t(type.pointee()); }
+ret::utype_t CNilType::unify_with_any(const hCAnyType& type)          { return ret::utype_t(type.pointee()); }
+ret::utype_t CNilType::unify_with_given(const hCGivenType& type)      { return new GivenFail(type.pointee(),this); }
+ret::utype_t CNilType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_nil(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CAnyType methods
+//
+ret::utype_t CAnyType::unify_with_special(const hCType& type,CFDNodeBase *,CFDNodeBase *)
+{
+  return type->unify_with_special(g_pTheEnv->nil(),node_type,node_this);
+}
+ret::utype_t CAnyType::unify_with_under(const hCUnderType& type)     { return new GivenFail(type.pointee(),this); }
+ret::utype_t CAnyType::unify_with_quoted(const hCQuotedType& type)   { return ret::utype_t(type.pointee()); }
+ret::utype_t CAnyType::unify_with_atom(const hCAtomType& type)       { return ret::utype_t(type.pointee()); }
+ret::utype_t CAnyType::unify_with_none(const hCNoneType& type)       { return new NNFail(type.pointee(),this); }
+ret::utype_t CAnyType::unify_with_internal(const hCInternalType& type)
+{
+  node_this = node_type;
+  return type->unify_with_any(this);
+}
+// If the GIVEN semantics is correct (i.e. not the old GIVEN), then the
+// unification always fails.With the old semantics it succeeds if ANY comes
+// from the input.
+ret::utype_t CAnyType::unify_with_given(const hCGivenType& type)
+{
+  bool input_this = node_this ? node_this->input() : g_pTheEnv->IsInput();
+  if (!input_this || g_pTheEnv->m_bCorrectGiven) return new GivenFail(type.pointee(),this);
+  return ret::utype_t(this);
+}
+ret::utype_t CAnyType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_any(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////////
+// CGivenType methods
+//
+ret::utype_t CGivenType::unify_with_special(const hCType& type,CFDNodeBase *,CFDNodeBase *)
+{
+  return type->unify_with_special(g_pTheEnv->nil(),node_type,node_this);
+}
+ret::utype_t CGivenType::unify_with_under(const hCUnderType& type)   { return new GivenFail(type.pointee(),this); }
+ret::utype_t CGivenType::unify_with_none(const hCNoneType& type)     { return new GivenFail(this,type.pointee()); }
+ret::utype_t CGivenType::unify_with_nil(const hCNilType& type)       { return new GivenFail(this,type.pointee()); }
+ret::utype_t CGivenType::unify_with_given(const hCGivenType& type)   { return new GivenFail(this,type.pointee()); }
+ret::utype_t CGivenType::unify_with_internal(const hCInternalType&)  { return new IGFail(); }
+ret::utype_t CGivenType::unify_with_quoted(const hCQuotedType& type)
+{
+  node_this = node_type;
+  return type->unify_with_given(this);
+}
+ret::utype_t CGivenType::unify_with_atom(const hCAtomType& type)
+{
+  node_this = node_type;
+  return type->unify_with_given(this);
+}
+ret::utype_t CGivenType::unify_with_any(const hCAnyType& type)
+{
+  node_this = node_type;
+  return type->unify_with_given(this);
+}
+ret::utype_t CGivenType::unify(const hCType& type,CFDNodeBase *n1,CFDNodeBase *n2)
+{
+  node_this = n2;
+  node_type = n1;
+  return type->unify_with_given(this);
+}
+
+////////////////////////////////////////////////////////////////////////////////
+// toString() methods of Fail objects
+//
+string SSFail::GetDesc() const
+{
+  string str("Special type <");
+  return str << m_type1 << " (" << typeid(*m_type1).name() << ")> and <"
+             << m_type2 << " (" << typeid(*m_type2).name() << ")> are inconsistent";
+}
+string INFail::GetDesc() const
+{
+  string str("Normal type <");
+  return str << m_type << "> is inconsistent with the internal type";
+}
+string NNFail::GetDesc() const
+{
+  string str("Normal types <");
+  return str << m_type1 << "> and <" << m_type2 << "> are inconsistent";
+}
+string NSFail::GetDesc() const
+{
+  string str("Normal type <");
+  return str << m_normal << "> and special type <" << m_special
+             << " (" << typeid(*m_special).name() << ")> are inconsistent";
+}
+string IUFail::GetDesc() const
+{
+  string str("Normal type <");
+  return str << m_type << "> is inconsistent with the internal type";
+}
+string IGFail::GetDesc() const
+{
+  return "Normal type <given> is inconsistent with the internal type";
+}
+string GivenFail::GetDesc() const
+{
+  char *aux = "";
+  if (m_normal->final() && !m_normal->none()) aux = " (not input)";
+  string str("Normal types <");
+  return str << m_given << "> and <" << m_normal << aux << "> are inconsistent";
+}

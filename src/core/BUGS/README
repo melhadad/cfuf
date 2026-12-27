@@ -1,0 +1,49 @@
+1. Pattern unification involving mergeable is not implemented correctly when unifying two patterns.
+   The unification is performed correctly, but the constraints are not added.
+   Observe this:
+   (define fd '((1 ((a x)))
+                (2 ((b y)))))
+   (define gr '((alt (((1 ((pattern (a dots c)))))))
+                (alt (((2 ((pattern (dots (* b) c)))))))
+                (alt ((({1} {2}))))))
+   Unifying the fd and the grammar yields
+   (define fd '((1 ((a x)
+                    (b y)
+                    (pattern ((* b) c))))
+                (2 {1})))
+   which is wrong, since pattern unification added a constraint ({1 a} {2 b}).The constraint cannot
+   be satisfied, so the unification should have failed.
+   Another problem is that if the unification fails on a later stage there will be no retry on the
+   pattern unification, since they were unified not in the 'enter-new-alt-branch' fashion.
+   On the other hand, when adding a pattern to an already existing one, the constraints are considered,
+   since adding a pattern is like entering another branch of the alt tree.And if the unification fails
+   later the patterns will be retried - this is like trying another branch of the pattern node in the
+   alt tree.
+   The difference is that the alt tree has the branches for the patterns (a dots c) and (dots (* b) c)
+   from the very beginning, but for the command ({1} {2}) there must be created a new branch dynamicly -
+   to enable retrial of the pattern unification.This is too expensive for something that rarely occurs.
+   
+   Note, that there are no problems with non mergeable patterns.If patterns has unified successfully, but
+   the unification has failed later, than there is no point in retrying the pattern, since non mergeable
+   patterns effect only the order of subconstituents to follow and do not the unification in the same branch.
+   Thus it is safe to fail the unification of patterns when retreating from the branch.
+
+2. The order in which the subconstituents are visited DOES matter, because of the given feature.For example,
+   suppose constituent A expanded into the set (B C D).If the constituent C relies on some feature that is
+   added be D and checks for its presence through the GIVEN value, then C fails and forces B to retry.All in
+   vain, since D and not B is responsible for the feature.Thus A fails too.It is easy to see, that had A
+   expanded into (B D C), there would not have been such a problem in the first place.
+
+   Note, that the problem arises only if the GIVEN attribute is treated erroneously as it is now.The current
+   implementation says that GIVEN succeeds if a feature is present, while the correct one says that not only
+   must the feature be present, but it also must come from the input.
+
+3. Constituent is a pair of the node itself and some path to it. The path is needed, since during
+   the unification there may arise a need to go above the constituent node. For efficiency reasons I
+   do not carry the path specifications found in pattern and cset statements, but hold references to
+   the nodes themselves. So when such a node is choosen I call Node2Path::get_abs_path() to get a path
+   to it. There is no way to know which path of many possible ones is returned by Node2Path::get_abs_path().
+   This may result in unanticipated unification results. I might fix it in the future and then I might
+   not.
+   
+   

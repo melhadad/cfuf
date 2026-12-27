@@ -1,0 +1,6 @@
+(define gr '((alt (((cat verb-group) 
+                    (v ((cat verb)))
+                    (pattern (v))) 
+                   ((cat list) 
+                    (pattern (constituent1)))
+                   ()))))

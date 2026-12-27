@@ -1,0 +1,517 @@
+// !$*UTF8*$!
+{
+	4DC035540C76B5E600C8E0CD /* Project object */ = {
+		activeBuildConfigurationName = debug;
+		activeExecutable = 4DC036080C77842B00C8E0CD /* rununify */;
+		activeTarget = 4DC036060C77842B00C8E0CD /* rununify */;
+		addToTargets = (
+			4DC036100C7784B800C8E0CD /* runvalue */,
+		);
+		breakpoints = (
+		);
+		breakpointsGroup = 4DC035BB0C777E1B00C8E0CD /* XCBreakpointsBucket */;
+		codeSenseManager = 4DC035590C76B5E600C8E0CD /* Code sense */;
+		executables = (
+			4DC035A70C777D1900C8E0CD /* runfdmanip */,
+			4DC035CA0C77812200C8E0CD /* runfdparse */,
+			4DC035D40C77815F00C8E0CD /* rungrcompile */,
+			4DC035DE0C7781C500C8E0CD /* rungrparse */,
+			4DC035E80C7781EF00C8E0CD /* runparams */,
+			4DC035F20C77822100C8E0CD /* runspecial */,
+			4DC035FC0C77840400C8E0CD /* runtokhier */,
+			4DC036080C77842B00C8E0CD /* rununify */,
+			4DC036120C7784B800C8E0CD /* runvalue */,
+		);
+		ignoreBreakpointsInProjectsDict = {
+		};
+		perUserDictionary = {
+			"PBXConfiguration.PBXBreakpointsDataSource.v1:1CA1AED706398EBD00589147" = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXBreakpointsDataSource_BreakpointID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					20,
+					210,
+					20,
+					110,
+					109,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXBreakpointsDataSource_ActionID,
+					PBXBreakpointsDataSource_TypeID,
+					PBXBreakpointsDataSource_BreakpointID,
+					PBXBreakpointsDataSource_UseID,
+					PBXBreakpointsDataSource_LocationID,
+					PBXBreakpointsDataSource_ConditionID,
+					PBXBreakpointsDataSource_ContinueID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXErrorsWarningsDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXErrorsWarningsDataSource_LocationID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					536,
+					45.2085,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXErrorsWarningsDataSource_TypeID,
+					PBXErrorsWarningsDataSource_MessageID,
+					PBXErrorsWarningsDataSource_LocationID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXExecutablesDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXExecutablesDataSource_NameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					22,
+					300,
+					288,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXExecutablesDataSource_ActiveFlagID,
+					PBXExecutablesDataSource_NameID,
+					PBXExecutablesDataSource_CommentsID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					207,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.PBXSymbolsDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXSymbolsDataSource_SymbolNameID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					16,
+					200,
+					50,
+					200,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXSymbolsDataSource_SymbolTypeIconID,
+					PBXSymbolsDataSource_SymbolNameID,
+					PBXSymbolsDataSource_SymbolTypeID,
+					PBXSymbolsDataSource_ReferenceNameID,
+				);
+			};
+			PBXConfiguration.PBXFileTableDataSource3.XCSCMDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					20,
+					376,
+					20,
+					48.1626,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_SCM_ColumnID,
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					200,
+					63,
+					20,
+					48,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 209330380;
+			PBXWorkspaceStateSaveDate = 209330380;
+		};
+		sourceControlManager = 4DC035580C76B5E600C8E0CD /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	4DC035580C76B5E600C8E0CD /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 1;
+		scmConfiguration = {
+		};
+		scmType = scm.subversion;
+	};
+	4DC035590C76B5E600C8E0CD /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	4DC035870C777AB200C8E0CD /* common */ = {
+		activeExec = 0;
+	};
+	4DC0358F0C777AF300C8E0CD /* args.cxx */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {868, 1316}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRect = "{{0, 0}, {868, 781}}";
+			sepNavWindowFrame = "{{15, 113}, {913, 910}}";
+		};
+	};
+	4DC035900C777AF300C8E0CD /* common.hxx */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {868, 1050}}";
+			sepNavSelRange = "{1189, 10}";
+			sepNavVisRect = "{{0, 0}, {868, 781}}";
+			sepNavWindowFrame = "{{61, 71}, {913, 910}}";
+		};
+	};
+	4DC035930C777AF300C8E0CD /* parse.cxx */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {868, 1022}}";
+			sepNavSelRange = "{402, 0}";
+			sepNavVisRect = "{{0, 0}, {868, 781}}";
+			sepNavWindowFrame = "{{38, 92}, {913, 910}}";
+		};
+	};
+	4DC035A50C777D1900C8E0CD /* runfdmanip */ = {
+		activeExec = 0;
+		executables = (
+			4DC035A70C777D1900C8E0CD /* runfdmanip */,
+		);
+	};
+	4DC035A70C777D1900C8E0CD /* runfdmanip */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runfdmanip;
+		sourceDirectories = (
+		);
+	};
+	4DC035BB0C777E1B00C8E0CD /* XCBreakpointsBucket */ = {
+		isa = XCBreakpointsBucket;
+		name = "Project Breakpoints";
+		objects = (
+			4DC036600C7796FB00C8E0CD /* rununify.cxx:70 */,
+		);
+	};
+	4DC035C80C77812200C8E0CD /* runfdparse */ = {
+		activeExec = 0;
+		executables = (
+			4DC035CA0C77812200C8E0CD /* runfdparse */,
+		);
+	};
+	4DC035CA0C77812200C8E0CD /* runfdparse */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runfdparse;
+		sourceDirectories = (
+		);
+	};
+	4DC035D20C77815F00C8E0CD /* rungrcompile */ = {
+		activeExec = 0;
+		executables = (
+			4DC035D40C77815F00C8E0CD /* rungrcompile */,
+		);
+	};
+	4DC035D40C77815F00C8E0CD /* rungrcompile */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = rungrcompile;
+		sourceDirectories = (
+		);
+	};
+	4DC035DC0C7781C500C8E0CD /* rungrparse */ = {
+		activeExec = 0;
+		executables = (
+			4DC035DE0C7781C500C8E0CD /* rungrparse */,
+		);
+	};
+	4DC035DE0C7781C500C8E0CD /* rungrparse */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = rungrparse;
+		sourceDirectories = (
+		);
+	};
+	4DC035E60C7781EF00C8E0CD /* runparams */ = {
+		activeExec = 0;
+		executables = (
+			4DC035E80C7781EF00C8E0CD /* runparams */,
+		);
+	};
+	4DC035E80C7781EF00C8E0CD /* runparams */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runparams;
+		sourceDirectories = (
+		);
+	};
+	4DC035F00C77822100C8E0CD /* runspecial */ = {
+		activeExec = 0;
+		executables = (
+			4DC035F20C77822100C8E0CD /* runspecial */,
+		);
+	};
+	4DC035F20C77822100C8E0CD /* runspecial */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runspecial;
+		sourceDirectories = (
+		);
+	};
+	4DC035FA0C77840400C8E0CD /* runtokhier */ = {
+		activeExec = 0;
+		executables = (
+			4DC035FC0C77840400C8E0CD /* runtokhier */,
+		);
+	};
+	4DC035FC0C77840400C8E0CD /* runtokhier */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runtokhier;
+		sourceDirectories = (
+		);
+	};
+	4DC036060C77842B00C8E0CD /* rununify */ = {
+		activeExec = 0;
+		executables = (
+			4DC036080C77842B00C8E0CD /* rununify */,
+		);
+	};
+	4DC036080C77842B00C8E0CD /* rununify */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 0;
+		activeArgIndices = (
+			YES,
+			YES,
+		);
+		argumentStrings = (
+			../../../../../scm/testsuit/gr0.scm,
+			../../../../../common/testsuit/ir0.scm,
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = rununify;
+		savedGlobals = {
+		};
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	4DC0360C0C77843C00C8E0CD /* rununify.cxx */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {824, 3528}}";
+			sepNavSelRange = "{2871, 0}";
+			sepNavVisRect = "{{0, 2909}, {824, 301}}";
+			sepNavWindowFrame = "{{920, 1}, {913, 910}}";
+		};
+	};
+	4DC036100C7784B800C8E0CD /* runvalue */ = {
+		activeExec = 0;
+		executables = (
+			4DC036120C7784B800C8E0CD /* runvalue */,
+		);
+	};
+	4DC036120C7784B800C8E0CD /* runvalue */ = {
+		isa = PBXExecutable;
+		activeArgIndex = 2147483647;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = runvalue;
+		sourceDirectories = (
+		);
+	};
+	4DC036600C7796FB00C8E0CD /* rununify.cxx:70 */ = {
+		isa = PBXFileBreakpoint;
+		actions = (
+			4DC036690C77985800C8E0CD /* XCBreakpointCommandAction */,
+		);
+		breakpointStyle = 0;
+		continueAfterActions = 0;
+		delayBeforeContinue = 0;
+		fileReference = 4DC0360C0C77843C00C8E0CD /* rununify.cxx */;
+		functionName = "main()";
+		hitCount = 1;
+		lineNumber = 70;
+		location = rununify;
+		modificationTime = 209330917.949418;
+		state = 1;
+	};
+	4DC036690C77985800C8E0CD /* XCBreakpointCommandAction */ = {
+		isa = XCBreakpointCommandAction;
+		command = "";
+		fallbackIsa = XCBreakpointAction;
+		logCommand = 0;
+		useDebuggerSideImplementation = 1;
+	};
+}

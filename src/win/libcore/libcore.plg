@@ -1,0 +1,189 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: libcore - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1370.tmp" with contents
+[
+/nologo /ML /W3 /GR /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fp"Release/libcore.pch" /Yu"stdcfuf.h" /Fo"Release/" /Fd"Release/" /FD @includes.txt /c 
+"C:\cfuf\src\core\api\cfuf.cxx"
+"C:\cfuf\src\core\api\cfuf_bkclass.cxx"
+"C:\cfuf\src\core\api\cfuf_fd.cxx"
+"C:\cfuf\src\core\api\cfuf_grammar.cxx"
+"C:\cfuf\src\core\api\cfuf_misc.cxx"
+"C:\cfuf\src\core\api\cfuf_special.cxx"
+"C:\cfuf\src\core\api\cfuf_type.cxx"
+"C:\cfuf\src\core\api\cfuf_typehier.cxx"
+"C:\cfuf\src\core\api\ctrlc.cxx"
+"C:\cfuf\src\core\base\b_main\b_deftypes.cxx"
+"C:\cfuf\src\core\base\b_main\b_env.cxx"
+"C:\cfuf\src\core\base\b_main\b_lexer.cxx"
+"C:\cfuf\src\core\base\b_main\b_objects.cxx"
+"C:\cfuf\src\core\base\b_tokhier\b_tokhier.cxx"
+"C:\cfuf\src\core\base\b_special\b_altparams.cxx"
+"C:\cfuf\src\core\base\b_special\b_bkclass.cxx"
+"C:\cfuf\src\core\base\b_special\b_control.cxx"
+"C:\cfuf\src\core\base\b_special\b_cset.cxx"
+"C:\cfuf\src\core\base\b_special\b_fset.cxx"
+"C:\cfuf\src\core\base\b_special\b_pattern.cxx"
+"C:\cfuf\src\core\parse\p_base\p_external.cxx"
+"C:\cfuf\src\core\parse\p_base\p_misc.cxx"
+"C:\cfuf\src\core\parse\p_base\p_objects.cxx"
+"C:\cfuf\src\core\parse\p_altparam\p_altparams.cxx"
+"C:\cfuf\src\core\parse\p_altparam\p_wait.cxx"
+"C:\cfuf\src\core\parse\p_special\p_control.cxx"
+"C:\cfuf\src\core\parse\p_special\p_cset.cxx"
+"C:\cfuf\src\core\parse\p_special\p_fset.cxx"
+"C:\cfuf\src\core\parse\p_special\p_pattern.cxx"
+"C:\cfuf\src\core\parse\p_main\p_alt.cxx"
+"C:\cfuf\src\core\parse\p_main\p_parser.cxx"
+"C:\cfuf\src\core\compile\c_barefd\c_barefd.cxx"
+"C:\cfuf\src\core\compile\c_barefd\c_fdbase.cxx"
+"C:\cfuf\src\core\compile\c_barefd\c_fditerator.cxx"
+"C:\cfuf\src\core\compile\c_barefd\c_fdnode.cxx"
+"C:\cfuf\src\core\compile\c_barefd\c_fdunify.cxx"
+"C:\cfuf\src\core\compile\c_extfd\c_cset.cxx"
+"C:\cfuf\src\core\compile\c_extfd\c_extfd.cxx"
+"C:\cfuf\src\core\compile\c_extfd\c_fset.cxx"
+"C:\cfuf\src\core\compile\c_extfd\c_pattern.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_altnode.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_baregr.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_branchnode.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_curloc.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_griterator.cxx"
+"C:\cfuf\src\core\compile\c_baregr\c_grnode.cxx"
+"C:\cfuf\src\core\compile\c_extgr\c_extgr.cxx"
+"C:\cfuf\src\core\compile\c_extgr\c_patnode.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_debug.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_fdcmp.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_fddump.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_fdnode2path.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_fdpprint.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_fdwalk.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_grdump.cxx"
+"C:\cfuf\src\core\unify\u_btrv.cxx"
+"C:\cfuf\src\core\unify\u_ctrv.cxx"
+"C:\cfuf\src\core\unify\u_fd.cxx"
+"C:\cfuf\src\core\unify\u_fdmanip.cxx"
+"C:\cfuf\src\core\unify\u_freezer.cxx"
+"C:\cfuf\src\core\unify\u_gr.cxx"
+"C:\cfuf\src\core\unify\u_unify.cxx"
+"C:\cfuf\src\core\trace\t_base.cxx"
+"C:\cfuf\src\core\trace\t_branch.cxx"
+"C:\cfuf\src\core\trace\t_cmd.cxx"
+"C:\cfuf\src\core\trace\t_constituent.cxx"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1370.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1371.tmp" with contents
+[
+/nologo /ML /W3 /GR /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fo"Release/" /Fd"Release/" /FD @includes.txt /c 
+"C:\cfuf\src\core\api\timer.cxx"
+"C:\cfuf\src\core\base\b_main\b_debugmem.cxx"
+"C:\cfuf\src\core\base\b_main\b_gmalloc_wrapper.c"
+"C:\cfuf\src\core\base\b_main\b_memory.cxx"
+"C:\cfuf\src\core\base\b_main\b_predefined.cxx"
+"C:\cfuf\src\core\base\b_tokhier\b_bits.cxx"
+"C:\cfuf\src\core\compile\c_misc\c_tkdot.cxx"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1371.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1372.tmp" with contents
+[
+/nologo /ML /W3 /GR /GX /O2 /D "WIN32" /D "NDEBUG" /D "_MBCS" /D "_LIB" /Fp"Release/libcore.pch" /Yc /Fo"Release/" /Fd"Release/" /FD @includes.txt /c 
+"C:\cfuf\src\win\libcore\stdcfuf.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1372.tmp" 
+Creating temporary file "C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1373.tmp" with contents
+[
+/nologo /out:"Release\libcore.lib" 
+.\Release\cfuf.obj
+.\Release\cfuf_bkclass.obj
+.\Release\cfuf_fd.obj
+.\Release\cfuf_grammar.obj
+.\Release\cfuf_misc.obj
+.\Release\cfuf_special.obj
+.\Release\cfuf_type.obj
+.\Release\cfuf_typehier.obj
+.\Release\ctrlc.obj
+.\Release\timer.obj
+.\Release\b_debugmem.obj
+.\Release\b_deftypes.obj
+.\Release\b_env.obj
+.\Release\b_gmalloc_wrapper.obj
+.\Release\b_lexer.obj
+.\Release\b_memory.obj
+.\Release\b_objects.obj
+.\Release\b_predefined.obj
+.\Release\b_bits.obj
+.\Release\b_tokhier.obj
+.\Release\b_altparams.obj
+.\Release\b_bkclass.obj
+.\Release\b_control.obj
+.\Release\b_cset.obj
+.\Release\b_fset.obj
+.\Release\b_pattern.obj
+.\Release\p_external.obj
+.\Release\p_misc.obj
+.\Release\p_objects.obj
+.\Release\p_altparams.obj
+.\Release\p_wait.obj
+.\Release\p_control.obj
+.\Release\p_cset.obj
+.\Release\p_fset.obj
+.\Release\p_pattern.obj
+.\Release\p_alt.obj
+.\Release\p_parser.obj
+.\Release\c_barefd.obj
+.\Release\c_fdbase.obj
+.\Release\c_fditerator.obj
+.\Release\c_fdnode.obj
+.\Release\c_fdunify.obj
+.\Release\c_cset.obj
+.\Release\c_extfd.obj
+.\Release\c_fset.obj
+.\Release\c_pattern.obj
+.\Release\c_altnode.obj
+.\Release\c_baregr.obj
+.\Release\c_branchnode.obj
+.\Release\c_curloc.obj
+.\Release\c_griterator.obj
+.\Release\c_grnode.obj
+.\Release\c_extgr.obj
+.\Release\c_patnode.obj
+.\Release\c_debug.obj
+.\Release\c_fdcmp.obj
+.\Release\c_fddump.obj
+.\Release\c_fdnode2path.obj
+.\Release\c_fdpprint.obj
+.\Release\c_fdwalk.obj
+.\Release\c_grdump.obj
+.\Release\c_tkdot.obj
+.\Release\u_btrv.obj
+.\Release\u_ctrv.obj
+.\Release\u_fd.obj
+.\Release\u_fdmanip.obj
+.\Release\u_freezer.obj
+.\Release\u_gr.obj
+.\Release\u_unify.obj
+.\Release\t_base.obj
+.\Release\t_branch.obj
+.\Release\t_cmd.obj
+.\Release\t_constituent.obj
+.\Release\stdcfuf.obj
+]
+Creating command line "link.exe -lib @C:\DOCUME~1\elhadad\LOCALS~1\Temp\RSP1373.tmp"
+<h3>Output Window</h3>
+Compiling...
+stdcfuf.cpp
+../../core\StlCfuf/hashset.h(8) : fatal error C1083: Cannot open include file: 'stl/hash_set.h': No such file or directory
+Error executing cl.exe.
+
+
+
+<h3>Results</h3>
+libcore.lib - 1 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

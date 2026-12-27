@@ -1,0 +1,1 @@
+LIBS=-lcfuf -lscm -lcurses -lguilereadline-v-12 -lstdc++

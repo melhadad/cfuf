@@ -1,0 +1,1065 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 42;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4DC035950C777AF300C8E0CD /* args.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC0358F0C777AF300C8E0CD /* args.cxx */; };
+		4DC035960C777AF300C8E0CD /* common.hxx in Headers */ = {isa = PBXBuildFile; fileRef = 4DC035900C777AF300C8E0CD /* common.hxx */; };
+		4DC035970C777AF300C8E0CD /* fddump.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035910C777AF300C8E0CD /* fddump.cxx */; };
+		4DC035980C777AF300C8E0CD /* grdump.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035920C777AF300C8E0CD /* grdump.cxx */; };
+		4DC035990C777AF300C8E0CD /* parse.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035930C777AF300C8E0CD /* parse.cxx */; };
+		4DC0359A0C777AF300C8E0CD /* types.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035940C777AF300C8E0CD /* types.cxx */; };
+		4DC035AF0C777D4A00C8E0CD /* runfdmanip.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035AE0C777D4A00C8E0CD /* runfdmanip.cxx */; };
+		4DC035CF0C77813800C8E0CD /* runfdparse.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035CE0C77813800C8E0CD /* runfdparse.cxx */; };
+		4DC035D90C77817800C8E0CD /* rungrcompile.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035D80C77817800C8E0CD /* rungrcompile.cxx */; };
+		4DC035E00C7781D500C8E0CD /* rungrparse.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035DF0C7781D500C8E0CD /* rungrparse.cxx */; };
+		4DC035ED0C77820000C8E0CD /* runparams.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035EC0C77820000C8E0CD /* runparams.cxx */; };
+		4DC035F70C7783CE00C8E0CD /* runspecial.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035F60C7783CE00C8E0CD /* runspecial.cxx */; };
+		4DC036000C77841400C8E0CD /* runtokhier.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC035FF0C77841400C8E0CD /* runtokhier.cxx */; };
+		4DC0360D0C77843C00C8E0CD /* rununify.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC0360C0C77843C00C8E0CD /* rununify.cxx */; };
+		4DC036140C7784C300C8E0CD /* runvalue.cxx in Sources */ = {isa = PBXBuildFile; fileRef = 4DC036130C7784C300C8E0CD /* runvalue.cxx */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4DC035BF0C777EAC00C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036200C7785B100C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036230C7786C800C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036270C7787CB00C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC0362A0C77880200C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC0362E0C77885C00C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036330C7788C400C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036350C7788CD00C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+		4DC036370C7788DD00C8E0CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC035540C76B5E600C8E0CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DC035870C777AB200C8E0CD;
+			remoteInfo = common;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4DC035880C777AB200C8E0CD /* libcommon.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libcommon.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC0358F0C777AF300C8E0CD /* args.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = args.cxx; path = ../../addons/common/args.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035900C777AF300C8E0CD /* common.hxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.h; name = common.hxx; path = ../../addons/common/common.hxx; sourceTree = SOURCE_ROOT; };
+		4DC035910C777AF300C8E0CD /* fddump.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = fddump.cxx; path = ../../addons/common/fddump.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035920C777AF300C8E0CD /* grdump.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = grdump.cxx; path = ../../addons/common/grdump.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035930C777AF300C8E0CD /* parse.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = parse.cxx; path = ../../addons/common/parse.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035940C777AF300C8E0CD /* types.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = types.cxx; path = ../../addons/common/types.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035A60C777D1900C8E0CD /* runfdmanip */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runfdmanip; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035AE0C777D4A00C8E0CD /* runfdmanip.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runfdmanip.cxx; path = ../../addons/runfdmanip.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035C90C77812200C8E0CD /* runfdparse */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runfdparse; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035CE0C77813800C8E0CD /* runfdparse.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runfdparse.cxx; path = ../../addons/runfdparse.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035D30C77815F00C8E0CD /* rungrcompile */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = rungrcompile; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035D80C77817800C8E0CD /* rungrcompile.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = rungrcompile.cxx; path = ../../addons/rungrcompile.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035DD0C7781C500C8E0CD /* rungrparse */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = rungrparse; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035DF0C7781D500C8E0CD /* rungrparse.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = rungrparse.cxx; path = ../../addons/rungrparse.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035E70C7781EF00C8E0CD /* runparams */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runparams; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035EC0C77820000C8E0CD /* runparams.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runparams.cxx; path = ../../addons/runparams.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035F10C77822100C8E0CD /* runspecial */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runspecial; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035F60C7783CE00C8E0CD /* runspecial.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runspecial.cxx; path = ../../addons/runspecial.cxx; sourceTree = SOURCE_ROOT; };
+		4DC035FB0C77840400C8E0CD /* runtokhier */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runtokhier; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC035FF0C77841400C8E0CD /* runtokhier.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runtokhier.cxx; path = ../../addons/runtokhier.cxx; sourceTree = SOURCE_ROOT; };
+		4DC036070C77842B00C8E0CD /* rununify */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = rununify; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC0360C0C77843C00C8E0CD /* rununify.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = rununify.cxx; path = ../../addons/rununify.cxx; sourceTree = SOURCE_ROOT; };
+		4DC036110C7784B800C8E0CD /* runvalue */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = runvalue; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC036130C7784C300C8E0CD /* runvalue.cxx */ = {isa = PBXFileReference; fileEncoding = 30; lastKnownFileType = sourcecode.cpp.cpp; name = runvalue.cxx; path = ../../addons/runvalue.cxx; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4DC035860C777AB200C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035A40C777D1900C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035C70C77812200C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035D10C77815F00C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035DB0C7781C500C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035E50C7781EF00C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035EF0C77822100C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035F90C77840400C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC036050C77842B00C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC0360F0C7784B800C8E0CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4DC035520C76B5E600C8E0CD = {
+			isa = PBXGroup;
+			children = (
+				4DC035890C777AB200C8E0CD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4DC035890C777AB200C8E0CD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4DC0361F0C7785A100C8E0CD /* runvalue */,
+				4DC0361E0C77859700C8E0CD /* rununify */,
+				4DC0361D0C77858700C8E0CD /* runtokhier */,
+				4DC0361C0C77857B00C8E0CD /* runspecial */,
+				4DC0361B0C77856C00C8E0CD /* runparams */,
+				4DC036190C77850E00C8E0CD /* rungrcompile */,
+				4DC036180C7784ED00C8E0CD /* runfdparse */,
+				4DC035A80C777D3000C8E0CD /* runfdmanip */,
+				4DC0358D0C777AC900C8E0CD /* common */,
+				4DC0361A0C77852000C8E0CD /* rungrparse */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4DC0358D0C777AC900C8E0CD /* common */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035880C777AB200C8E0CD /* libcommon.a */,
+				4DC0358E0C777AD100C8E0CD /* Sources */,
+			);
+			name = common;
+			sourceTree = "<group>";
+		};
+		4DC0358E0C777AD100C8E0CD /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4DC0358F0C777AF300C8E0CD /* args.cxx */,
+				4DC035900C777AF300C8E0CD /* common.hxx */,
+				4DC035910C777AF300C8E0CD /* fddump.cxx */,
+				4DC035920C777AF300C8E0CD /* grdump.cxx */,
+				4DC035930C777AF300C8E0CD /* parse.cxx */,
+				4DC035940C777AF300C8E0CD /* types.cxx */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		4DC035A80C777D3000C8E0CD /* runfdmanip */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035AE0C777D4A00C8E0CD /* runfdmanip.cxx */,
+				4DC035A60C777D1900C8E0CD /* runfdmanip */,
+			);
+			name = runfdmanip;
+			sourceTree = "<group>";
+		};
+		4DC036180C7784ED00C8E0CD /* runfdparse */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035CE0C77813800C8E0CD /* runfdparse.cxx */,
+				4DC035C90C77812200C8E0CD /* runfdparse */,
+			);
+			name = runfdparse;
+			sourceTree = "<group>";
+		};
+		4DC036190C77850E00C8E0CD /* rungrcompile */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035D80C77817800C8E0CD /* rungrcompile.cxx */,
+				4DC035D30C77815F00C8E0CD /* rungrcompile */,
+			);
+			name = rungrcompile;
+			sourceTree = "<group>";
+		};
+		4DC0361A0C77852000C8E0CD /* rungrparse */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035DF0C7781D500C8E0CD /* rungrparse.cxx */,
+				4DC035DD0C7781C500C8E0CD /* rungrparse */,
+			);
+			name = rungrparse;
+			sourceTree = "<group>";
+		};
+		4DC0361B0C77856C00C8E0CD /* runparams */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035EC0C77820000C8E0CD /* runparams.cxx */,
+				4DC035E70C7781EF00C8E0CD /* runparams */,
+			);
+			name = runparams;
+			sourceTree = "<group>";
+		};
+		4DC0361C0C77857B00C8E0CD /* runspecial */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035F60C7783CE00C8E0CD /* runspecial.cxx */,
+				4DC035F10C77822100C8E0CD /* runspecial */,
+			);
+			name = runspecial;
+			sourceTree = "<group>";
+		};
+		4DC0361D0C77858700C8E0CD /* runtokhier */ = {
+			isa = PBXGroup;
+			children = (
+				4DC035FF0C77841400C8E0CD /* runtokhier.cxx */,
+				4DC035FB0C77840400C8E0CD /* runtokhier */,
+			);
+			name = runtokhier;
+			sourceTree = "<group>";
+		};
+		4DC0361E0C77859700C8E0CD /* rununify */ = {
+			isa = PBXGroup;
+			children = (
+				4DC0360C0C77843C00C8E0CD /* rununify.cxx */,
+				4DC036070C77842B00C8E0CD /* rununify */,
+			);
+			name = rununify;
+			sourceTree = "<group>";
+		};
+		4DC0361F0C7785A100C8E0CD /* runvalue */ = {
+			isa = PBXGroup;
+			children = (
+				4DC036130C7784C300C8E0CD /* runvalue.cxx */,
+				4DC036110C7784B800C8E0CD /* runvalue */,
+			);
+			name = runvalue;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		4DC035840C777AB200C8E0CD /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035960C777AF300C8E0CD /* common.hxx in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		4DC035870C777AB200C8E0CD /* common */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC0358A0C777AB200C8E0CD /* Build configuration list for PBXNativeTarget "common" */;
+			buildPhases = (
+				4DC035840C777AB200C8E0CD /* Headers */,
+				4DC035850C777AB200C8E0CD /* Sources */,
+				4DC035860C777AB200C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = common;
+			productName = common;
+			productReference = 4DC035880C777AB200C8E0CD /* libcommon.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		4DC035A50C777D1900C8E0CD /* runfdmanip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035A90C777D3000C8E0CD /* Build configuration list for PBXNativeTarget "runfdmanip" */;
+			buildPhases = (
+				4DC035A30C777D1900C8E0CD /* Sources */,
+				4DC035A40C777D1900C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC035C00C777EAC00C8E0CD /* PBXTargetDependency */,
+			);
+			name = runfdmanip;
+			productName = runfdmanip;
+			productReference = 4DC035A60C777D1900C8E0CD /* runfdmanip */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035C80C77812200C8E0CD /* runfdparse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035CB0C77812700C8E0CD /* Build configuration list for PBXNativeTarget "runfdparse" */;
+			buildPhases = (
+				4DC035C60C77812200C8E0CD /* Sources */,
+				4DC035C70C77812200C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036210C7785B100C8E0CD /* PBXTargetDependency */,
+			);
+			name = runfdparse;
+			productName = runfdparse;
+			productReference = 4DC035C90C77812200C8E0CD /* runfdparse */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035D20C77815F00C8E0CD /* rungrcompile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035D50C77816700C8E0CD /* Build configuration list for PBXNativeTarget "rungrcompile" */;
+			buildPhases = (
+				4DC035D00C77815F00C8E0CD /* Sources */,
+				4DC035D10C77815F00C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036240C7786C800C8E0CD /* PBXTargetDependency */,
+			);
+			name = rungrcompile;
+			productName = rungrcompile;
+			productReference = 4DC035D30C77815F00C8E0CD /* rungrcompile */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035DC0C7781C500C8E0CD /* rungrparse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035E10C7781D500C8E0CD /* Build configuration list for PBXNativeTarget "rungrparse" */;
+			buildPhases = (
+				4DC035DA0C7781C500C8E0CD /* Sources */,
+				4DC035DB0C7781C500C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036280C7787CB00C8E0CD /* PBXTargetDependency */,
+			);
+			name = rungrparse;
+			productName = rungrparse;
+			productReference = 4DC035DD0C7781C500C8E0CD /* rungrparse */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035E60C7781EF00C8E0CD /* runparams */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035E90C7781F300C8E0CD /* Build configuration list for PBXNativeTarget "runparams" */;
+			buildPhases = (
+				4DC035E40C7781EF00C8E0CD /* Sources */,
+				4DC035E50C7781EF00C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC0362B0C77880200C8E0CD /* PBXTargetDependency */,
+			);
+			name = runparams;
+			productName = runparams;
+			productReference = 4DC035E70C7781EF00C8E0CD /* runparams */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035F00C77822100C8E0CD /* runspecial */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC035F30C77822500C8E0CD /* Build configuration list for PBXNativeTarget "runspecial" */;
+			buildPhases = (
+				4DC035EE0C77822100C8E0CD /* Sources */,
+				4DC035EF0C77822100C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC0362F0C77885C00C8E0CD /* PBXTargetDependency */,
+			);
+			name = runspecial;
+			productName = runspecial;
+			productReference = 4DC035F10C77822100C8E0CD /* runspecial */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC035FA0C77840400C8E0CD /* runtokhier */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC036010C77841400C8E0CD /* Build configuration list for PBXNativeTarget "runtokhier" */;
+			buildPhases = (
+				4DC035F80C77840400C8E0CD /* Sources */,
+				4DC035F90C77840400C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036360C7788CD00C8E0CD /* PBXTargetDependency */,
+			);
+			name = runtokhier;
+			productName = runtokhier;
+			productReference = 4DC035FB0C77840400C8E0CD /* runtokhier */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC036060C77842B00C8E0CD /* rununify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC036090C77842F00C8E0CD /* Build configuration list for PBXNativeTarget "rununify" */;
+			buildPhases = (
+				4DC036040C77842B00C8E0CD /* Sources */,
+				4DC036050C77842B00C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036340C7788C400C8E0CD /* PBXTargetDependency */,
+			);
+			name = rununify;
+			productName = rununify;
+			productReference = 4DC036070C77842B00C8E0CD /* rununify */;
+			productType = "com.apple.product-type.tool";
+		};
+		4DC036100C7784B800C8E0CD /* runvalue */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DC036150C7784C300C8E0CD /* Build configuration list for PBXNativeTarget "runvalue" */;
+			buildPhases = (
+				4DC0360E0C7784B800C8E0CD /* Sources */,
+				4DC0360F0C7784B800C8E0CD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DC036380C7788DD00C8E0CD /* PBXTargetDependency */,
+			);
+			name = runvalue;
+			productName = runvalue;
+			productReference = 4DC036110C7784B800C8E0CD /* runvalue */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC035540C76B5E600C8E0CD /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 4DC035550C76B5E600C8E0CD /* Build configuration list for PBXProject "addons" */;
+			hasScannedForEncodings = 0;
+			mainGroup = 4DC035520C76B5E600C8E0CD;
+			productRefGroup = 4DC035890C777AB200C8E0CD /* Products */;
+			projectDirPath = "";
+			targets = (
+				4DC035870C777AB200C8E0CD /* common */,
+				4DC035A50C777D1900C8E0CD /* runfdmanip */,
+				4DC035C80C77812200C8E0CD /* runfdparse */,
+				4DC035D20C77815F00C8E0CD /* rungrcompile */,
+				4DC035DC0C7781C500C8E0CD /* rungrparse */,
+				4DC035E60C7781EF00C8E0CD /* runparams */,
+				4DC035F00C77822100C8E0CD /* runspecial */,
+				4DC035FA0C77840400C8E0CD /* runtokhier */,
+				4DC036060C77842B00C8E0CD /* rununify */,
+				4DC036100C7784B800C8E0CD /* runvalue */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4DC035850C777AB200C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035950C777AF300C8E0CD /* args.cxx in Sources */,
+				4DC035970C777AF300C8E0CD /* fddump.cxx in Sources */,
+				4DC035980C777AF300C8E0CD /* grdump.cxx in Sources */,
+				4DC035990C777AF300C8E0CD /* parse.cxx in Sources */,
+				4DC0359A0C777AF300C8E0CD /* types.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035A30C777D1900C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035AF0C777D4A00C8E0CD /* runfdmanip.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035C60C77812200C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035CF0C77813800C8E0CD /* runfdparse.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035D00C77815F00C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035D90C77817800C8E0CD /* rungrcompile.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035DA0C7781C500C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035E00C7781D500C8E0CD /* rungrparse.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035E40C7781EF00C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035ED0C77820000C8E0CD /* runparams.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035EE0C77822100C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC035F70C7783CE00C8E0CD /* runspecial.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC035F80C77840400C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC036000C77841400C8E0CD /* runtokhier.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC036040C77842B00C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC0360D0C77843C00C8E0CD /* rununify.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DC0360E0C7784B800C8E0CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DC036140C7784C300C8E0CD /* runvalue.cxx in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4DC035C00C777EAC00C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC035BF0C777EAC00C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036210C7785B100C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036200C7785B100C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036240C7786C800C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036230C7786C800C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036280C7787CB00C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036270C7787CB00C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC0362B0C77880200C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC0362A0C77880200C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC0362F0C77885C00C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC0362E0C77885C00C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036340C7788C400C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036330C7788C400C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036360C7788CD00C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036350C7788CD00C8E0CD /* PBXContainerItemProxy */;
+		};
+		4DC036380C7788DD00C8E0CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4DC035870C777AB200C8E0CD /* common */;
+			targetProxy = 4DC036370C7788DD00C8E0CD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4DC035560C76B5E600C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				LIBRARY_SEARCH_PATHS = "../core/build/$(CONFIGURATION)";
+				OTHER_LDFLAGS = (
+					"-lcommon",
+					"-lcfuf",
+				);
+				USER_HEADER_SEARCH_PATHS = "../../core ../../addons/common";
+				WARNING_CFLAGS = "-Wno-deprecated";
+				WARNING_LDFLAGS = "";
+			};
+			name = debug;
+		};
+		4DC035570C76B5E600C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				LIBRARY_SEARCH_PATHS = "../core/build/$(CONFIGURATION)";
+				OTHER_LDFLAGS = (
+					"-lcommon",
+					"-lcfuf",
+				);
+				USER_HEADER_SEARCH_PATHS = "../../core ../../addons/common";
+				WARNING_CFLAGS = "-Wno-deprecated";
+				WARNING_LDFLAGS = "";
+			};
+			name = release;
+		};
+		4DC0358B0C777AB200C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INSTALL_PATH = /usr/local/lib;
+				LIBRARY_SEARCH_PATHS = "";
+				OTHER_LDFLAGS = "";
+				PREBINDING = NO;
+				PRODUCT_NAME = common;
+				USER_HEADER_SEARCH_PATHS = ../../core;
+				WARNING_CFLAGS = "-Wno-deprecated";
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC0358C0C777AB200C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_DEBUGGING_SYMBOLS = full;
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				INSTALL_PATH = /usr/local/lib;
+				LIBRARY_SEARCH_PATHS = "";
+				OTHER_LDFLAGS = "";
+				PREBINDING = NO;
+				PRODUCT_NAME = common;
+				USER_HEADER_SEARCH_PATHS = ../../core;
+				WARNING_CFLAGS = "-Wno-deprecated";
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035AA0C777D3000C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				LIBRARY_SEARCH_PATHS = "../core/build/$(CONFIGURATION)";
+				PREBINDING = NO;
+				PRODUCT_NAME = runfdmanip;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035AB0C777D3000C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				LIBRARY_SEARCH_PATHS = "../core/build/$(CONFIGURATION)";
+				PREBINDING = NO;
+				PRODUCT_NAME = runfdmanip;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035CC0C77812700C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runfdparse;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035CD0C77812700C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runfdparse;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035D60C77816700C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rungrcompile;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035D70C77816700C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rungrcompile;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035E20C7781D500C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rungrparse;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035E30C7781D500C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rungrparse;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035EA0C7781F300C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runparams;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035EB0C7781F300C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runparams;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC035F40C77822500C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runspecial;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC035F50C77822500C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runspecial;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC036020C77841400C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runtokhier;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC036030C77841400C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runtokhier;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC0360A0C77842F00C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rununify;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC0360B0C77842F00C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = rununify;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+		4DC036160C7784C300C8E0CD /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runvalue;
+				ZERO_LINK = NO;
+			};
+			name = debug;
+		};
+		4DC036170C7784C300C8E0CD /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				GCC_MODEL_TUNING = G5;
+				INSTALL_PATH = "$(HOME)/bin";
+				PREBINDING = NO;
+				PRODUCT_NAME = runvalue;
+				ZERO_LINK = NO;
+			};
+			name = release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4DC035550C76B5E600C8E0CD /* Build configuration list for PBXProject "addons" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035560C76B5E600C8E0CD /* debug */,
+				4DC035570C76B5E600C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC0358A0C777AB200C8E0CD /* Build configuration list for PBXNativeTarget "common" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC0358B0C777AB200C8E0CD /* debug */,
+				4DC0358C0C777AB200C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035A90C777D3000C8E0CD /* Build configuration list for PBXNativeTarget "runfdmanip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035AA0C777D3000C8E0CD /* debug */,
+				4DC035AB0C777D3000C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035CB0C77812700C8E0CD /* Build configuration list for PBXNativeTarget "runfdparse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035CC0C77812700C8E0CD /* debug */,
+				4DC035CD0C77812700C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035D50C77816700C8E0CD /* Build configuration list for PBXNativeTarget "rungrcompile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035D60C77816700C8E0CD /* debug */,
+				4DC035D70C77816700C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035E10C7781D500C8E0CD /* Build configuration list for PBXNativeTarget "rungrparse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035E20C7781D500C8E0CD /* debug */,
+				4DC035E30C7781D500C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035E90C7781F300C8E0CD /* Build configuration list for PBXNativeTarget "runparams" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035EA0C7781F300C8E0CD /* debug */,
+				4DC035EB0C7781F300C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC035F30C77822500C8E0CD /* Build configuration list for PBXNativeTarget "runspecial" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC035F40C77822500C8E0CD /* debug */,
+				4DC035F50C77822500C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC036010C77841400C8E0CD /* Build configuration list for PBXNativeTarget "runtokhier" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC036020C77841400C8E0CD /* debug */,
+				4DC036030C77841400C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC036090C77842F00C8E0CD /* Build configuration list for PBXNativeTarget "rununify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC0360A0C77842F00C8E0CD /* debug */,
+				4DC0360B0C77842F00C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+		4DC036150C7784C300C8E0CD /* Build configuration list for PBXNativeTarget "runvalue" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DC036160C7784C300C8E0CD /* debug */,
+				4DC036170C7784C300C8E0CD /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DC035540C76B5E600C8E0CD /* Project object */;
+}

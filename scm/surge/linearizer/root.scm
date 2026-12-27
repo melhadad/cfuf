@@ -1,0 +1,8 @@
+(chdir "linearizer")
+(load "misc-to-arrange.scm")
+(load "general-utils.scm")
+(load "linearize.scm")
+(load "dispatch-morph.scm")
+(load "morphology.scm")
+(load "lexicon.scm")
+(chdir "..")

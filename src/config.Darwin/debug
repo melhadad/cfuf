@@ -1,0 +1,8 @@
+CFG=debug
+INC=
+OBJ_ROOT=/tmp/$(USER)/obj/
+PRODUCT_ROOT=$(HOME)/work/cfuf/src/bin/
+DEFINES=-Dunix -Dfreebsd
+CFLAGS=-g
+CXXFLAGS=-g -Wno-deprecated
+LDFLAGS=-lgcc_s.1

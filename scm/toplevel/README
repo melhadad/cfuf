@@ -1,0 +1,5 @@
+This directory contains three kinds of files:
+1. The cfuf toplevel scheme files:
+   base.scm cfuf.scm refresh-fug.scm and test.scm.
+2. The scheme files coming with the Aubrey Jaffer's scm5b3 package:
+   Iedline.scm Init.scm Link.scm Macro.scm Transcen.scm.

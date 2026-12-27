@@ -1,0 +1,5 @@
+(define gr '((alt top-level-cat (((alt voice-123 (:wait dative-move)
+                                       (((subject {^1 partic}))))
+                                  (alt dative-move-default (((dative-move no))))
+                                  (alt subject-mood (((subject given)))))
+                                 ()))))

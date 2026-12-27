@@ -1,0 +1,5 @@
+(define fd '((1 ((a x)
+                 (pattern (a dots c))))
+             (2 ((b y)
+                 (pattern (dots (* b) c))))
+             (1 {2})))

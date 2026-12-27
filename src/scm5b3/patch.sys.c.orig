@@ -1,0 +1,11 @@
+--- sys.c	Sat Jul 18 12:34:38 1998
++++ sys.c.orig	Sat Jul 18 12:34:35 1998
+@@ -352,7 +352,7 @@
+ {
+   SCM z;
+   ASSERT(INUMP(pos) && INUM(pos) >= 0, pos, ARG1, caller);
+-  ASSERT(NIMP(str) && (STRINGP(str) || SYMBOLP(str)), str, ARG2, caller);
++  ASSERT(NIMP(str) && (STRINGP(str) || SYMBOLP(str)), str, ARG1, caller);
+   str = cons(pos, str);
+   NEWCELL(z);
+   DEFER_INTS;

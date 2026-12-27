@@ -1,0 +1,8 @@
+CFG=release
+INC=
+OBJ_ROOT=/tmp/$(USER)/obj/
+PRODUCT_ROOT=$(HOME)/work/cfuf/src/bin/
+DEFINES=-Dunix -Dfreebsd
+CFLAGS=-g -O2
+CXXFLAGS=-g -O2 -Wno-deprecated
+LDFLAGS=-lgcc_s.1

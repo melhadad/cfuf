@@ -1,0 +1,6 @@
+;; (chdir "linearizer")
+;; (load "heb-linearizer.scm")
+;; (load "verb-morph.scm")
+;; (chdir "..")
+(print "HUGG linearizer has not been ported yet")
+(define store-Hebrew-nouns (lambda args #t))

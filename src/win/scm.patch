@@ -1,0 +1,37 @@
+diff -r scm5b3/findexec.c /c/cfuf/scm5b3/findexec.c
+40,41c40,53
+< #include <sys/file.h>
+< #include <sys/param.h>
+---
+> #ifdef _WIN32
+> # include <sys/stat.h>
+> # include <string.h>
+> # include <io.h>
+> # include <direct.h>
+> # include <stdlib.h>
+> # include <stdio.h>
+> # define MAXPATHLEN FILENAME_MAX
+> # define X_OK 0
+> #else
+> # include <sys/file.h>
+> # include <sys/param.h>
+> #endif
+> 
+58c70
+< # else
+---
+> # elif !defined(_WIN32)
+97a110,111
+> #ifndef _WIN32
+> 
+169a184
+> #endif
+diff -r scm5b3/scm.c /c/cfuf/scm5b3/scm.c
+49c49
+< #ifdef __IBMC__
+---
+> #if defined(__IBMC__) || defined(_WIN32)
+diff -r scm5b3/sys.c /c/cfuf/scm5b3/sys.c
+1545a1546,1547
+> void    lfflush(SCM port);            /* internal SCM call */
+> 
